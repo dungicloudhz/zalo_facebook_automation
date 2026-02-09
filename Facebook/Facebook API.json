@@ -1,0 +1,1064 @@
+{
+  "name": "Facebook API",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "# FACEBOOK USER\n`Sử dụng phiên cookies để đăng nhập và tự động hóa.`\n`Cookies facebook.com: nhắn tin message user, quản lý bạn bè, nhóm chát, đăng bài user/group và nhiều tiện tích khác`\n`Cookies bussiness.facebook.com:...`\n# Tính năng chính\n- Nhắn tin, reaction, gửi sticker, forward attachment\n- Quản lý bạn bè, follow/unfollow, friend requests\n- Quản lý thread/group chat\n- Đăng bài, comment, share preview\n- Trang, nhóm, notes, story, sticker, upload media\n# Lưu ý\n- (user): là sử dụng cookie user, tương tác được message group của nick cá nhân.\n- (*): tính năng thử nghiệm chưa ổn định.\n- Hiện tại node không chat bằng page, và không có trigger cho page.\n# Credentials account\n- **Facebook User API Credential**: dùng để đăng nhập tài khoản Facebook.",
+        "height": 544,
+        "width": 768
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -528,
+        96
+      ],
+      "typeVersion": 1,
+      "id": "22b9c255-9e5a-4ffb-b6e4-b4eceff3e83f",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "**Message**: tin nhắn đến messenger cá nhân",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        736
+      ],
+      "id": "3872b6cd-c639-4095-9ef8-701e73050dab",
+      "name": "Note1"
+    },
+    {
+      "parameters": {
+        "content": "**Reply**: tin nhắn trả lời đến messenger cá nhân",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -256,
+        736
+      ],
+      "id": "0a1b61d7-9796-4078-a967-c1926b315f3c",
+      "name": "Note"
+    },
+    {
+      "parameters": {
+        "content": "**Typing**: ai đó đang soạn tin",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        16,
+        736
+      ],
+      "id": "cdb80708-d802-4f76-9794-e14f1693fc49",
+      "name": "Note2"
+    },
+    {
+      "parameters": {
+        "content": "**Read Receipt**: đã đọc tin nhắn",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        992
+      ],
+      "id": "355ee461-b17e-41d4-a042-93a98d111084",
+      "name": "Note3"
+    },
+    {
+      "parameters": {
+        "content": "**Unsend**: thu hồi tin nhắn",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -256,
+        992
+      ],
+      "id": "a586be54-12c5-4bae-bbca-aeeb97936ce9",
+      "name": "Note4"
+    },
+    {
+      "parameters": {
+        "content": "\n**Reaction**: thả cảm xúc",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        16,
+        992
+      ],
+      "id": "e92b6024-2371-44e7-abea-5a493ed02b35",
+      "name": "Note5"
+    },
+    {
+      "parameters": {
+        "content": "**Presence**: thay đổi trạng thái đang online/offline",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        1248
+      ],
+      "id": "64af99c9-21de-484c-b4ed-e21650c95faf",
+      "name": "Note6"
+    },
+    {
+      "parameters": {
+        "content": "",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -256,
+        1248
+      ],
+      "id": "eb59015a-e0db-4f7a-9082-b7905885f9bc",
+      "name": "Note7"
+    },
+    {
+      "parameters": {
+        "content": "",
+        "height": 256,
+        "width": 272,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        16,
+        1248
+      ],
+      "id": "c19cb0b6-af20-488b-b2f3-3ead16ca1e1a",
+      "name": "Note8"
+    },
+    {
+      "parameters": {
+        "content": "# Zalo Trigger",
+        "height": 848,
+        "width": 816,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        656
+      ],
+      "id": "3bbb5db8-ad7e-4380-aa4a-6f67174b4f76",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "content": "# Trigger Notification & Messenger\n`Lắng nghe tin nhắn Messenger và thông báo Facebook cá nhân`\n`Trigger → Notification & Messenger`\n# Credentials account\n- **Facebook User API Credential**: dùng để đăng nhập tài khoản Facebook\n# Trigger On\n- **Message**: Tin nhắn đến Messenger cá nhân  \n- **Reply**: Tin nhắn trả lời đến Messenger cá nhân  \n- **Typing**: Ai đó đang soạn tin  \n- **Read Receipt**: Đã đọc tin nhắn  \n- **Unsend**: Thu hồi tin nhắn  \n- **Reaction**: Thả cảm xúc  \n- **Presence**: Thay đổi trạng thái online/offline\n# Parameters Message Event\n- **Proxy**: proxy đăng nhập nếu cần (nên trùng với proxy đã dùng để lấy cookies).\n- **Self Listen**: lắng nghe sự kiện do chính bạn thực hiện.\n- **Auto Mark Read**: tự động đánh dấu đã đọc (khuyến nghị tắt khi test).\n- **Reconnect Base Delay (s)**: thời gian chờ trước khi thử reconnect.\n- **Auto Restart(h)**: tự kết nối lại nếu quá lâu không có event (0 = tắt).\n- **Max Relogin Per Hour**: giới hạn số lần relogin để tránh checkpoint.\n# Notifications\n- **Enable Notifications**: bật lắng nghe thông báo đến tài khoản.\n- **Ignore Types**: bỏ qua một số loại thông báo.\n- **Interval (m)**: chu kỳ kiểm tra thông báo.\n- **Count**: số lượng thông báo tối đa cần lấy.\n- **Lookback Minutes**: lấy thông báo xong X phút gần nhất.\n- **Filter Tokens (comma separated)**: để trống.\n- **Doc ID (Optional)**: để trống.\n# Lưu ý\n- Chat riêng 1-1 mã hóa đầu cuối nên không hoạt động.\n- Hạn chế spam để tránh checkpoint.\n- Trigger có 2 output: `messager` và `notification` để tách luồng xử lý.\n# Hướng dẫn \n1. Chọn Trigger On và cấu hình tùy chọn cần thiết.\n2. Kích hoạt workflow để bắt đầu lắng nghe.\n3. Gửi thử tin nhắn/notification để kiểm tra output.",
+        "height": 1072,
+        "width": 816,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        304,
+        656
+      ],
+      "id": "c9819958-a2d6-43ea-aebf-e783c198321d",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "message"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        -448,
+        832
+      ],
+      "id": "776b9603-b252-4556-9206-fc6687074a4b",
+      "name": "Message"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "message_reply"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        -176,
+        832
+      ],
+      "id": "864a468c-3bcd-4be1-acab-e5f34eb6872a",
+      "name": "Reply"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "read_receipt"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        -448,
+        1088
+      ],
+      "id": "bbb2eaa0-c8ae-4aee-9e1b-d4014350d314",
+      "name": "Read Receipt"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "message_unsend"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        -176,
+        1088
+      ],
+      "id": "bebe146b-7f2b-4427-9c35-1905a3450632",
+      "name": "Unsend"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "typ"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        96,
+        832
+      ],
+      "id": "abe64155-d21d-4e74-bb44-e873748683dc",
+      "name": "Typing2"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "message_reaction"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        96,
+        1088
+      ],
+      "id": "0abd96f3-2877-40fd-a9a3-581271425e10",
+      "name": "Reaction"
+    },
+    {
+      "parameters": {
+        "eventsToReceive": [
+          "presence"
+        ]
+      },
+      "type": "n8n-nodes-ultimate.facebookUserTrigger",
+      "typeVersion": 1,
+      "position": [
+        -464,
+        1328
+      ],
+      "id": "8c83e138-564b-408c-9525-79e3690f96b9",
+      "name": "Presence"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        592
+      ],
+      "id": "38680e7f-fd6c-423f-a4be-7043976f4973",
+      "name": "Send Message"
+    },
+    {
+      "parameters": {
+        "operation": "sendSticker"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2160,
+        592
+      ],
+      "id": "ac8ee660-c21d-466b-b5aa-a04f5ac1320f",
+      "name": "Send Sticker"
+    },
+    {
+      "parameters": {
+        "operation": "setMessageReaction"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2656,
+        592
+      ],
+      "id": "ff55143e-cab1-4faf-a6b0-1b4101a24d03",
+      "name": "Set Message Reaction"
+    },
+    {
+      "parameters": {
+        "operation": "forwardAttachment"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3168,
+        592
+      ],
+      "id": "aa3a65da-0286-4131-a562-43817e8e8913",
+      "name": "Forward Attachment"
+    },
+    {
+      "parameters": {
+        "operation": "unsendMessage"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1664,
+        1024
+      ],
+      "id": "54058cce-f8ae-4438-824e-28e88389f4f8",
+      "name": "Unsend Message"
+    },
+    {
+      "parameters": {
+        "operation": "deleteMessage"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2160,
+        1024
+      ],
+      "id": "ea2a6b52-2b35-49a1-b139-92159c790bc3",
+      "name": "Delete Message"
+    },
+    {
+      "parameters": {
+        "operation": "editMessage"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2656,
+        1024
+      ],
+      "id": "01b75390-cdd2-4c21-8bdd-3f6e84216360",
+      "name": "Edit Message"
+    },
+    {
+      "parameters": {
+        "operation": "markAsReadAll"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3152,
+        1024
+      ],
+      "id": "f5b7ca71-af60-4211-b617-78de03e29558",
+      "name": "Mark All as Read"
+    },
+    {
+      "parameters": {
+        "operation": "markAsSeen"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        1584
+      ],
+      "id": "578e780a-4655-4e28-bde7-fbb3850a2a22",
+      "name": "Mark as Seen"
+    },
+    {
+      "parameters": {
+        "operation": "markAsDelivered"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2128,
+        1584
+      ],
+      "id": "cf6ea780-218c-4c17-8cf1-719b0c4a5a07",
+      "name": "Mark as Delivered"
+    },
+    {
+      "parameters": {
+        "operation": "resolvePhotoUrl"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2656,
+        1584
+      ],
+      "id": "940791f4-9329-4d31-b0be-9cb6fd87a09a",
+      "name": "Resolve Photo URL"
+    },
+    {
+      "parameters": {
+        "content": "# Send Message\n`Gửi tinh nhắn (user)`\n`Message → Send Message`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat.\n# Message\n- **Message**: nội dung tin nhắn văn bản (tùy chọn).\n    - **Reply To Message ID**: ID tin nhắn cần trả lời (tùy chọn).\n    - **Sticker ID**: ID sticker để gửi (tùy chọn).\n# Attachment\n- **Attachment Type**: chọn cách gửi file.\n    - **Binary Property Name(s)**: tên binary property (có thể nhiều, cách nhau bằng dấu phẩy).\n    - **File Path(s)**: đường dẫn file (có thể nhiều, cách nhau bằng dấu phẩy).\n    - **Attachment URL(s)**: URL file (có thể nhiều, cách nhau bằng dấu phẩy).\n# Options\n- **Is Single User**: dùng userId khi chat 1-1 (không khả dụng do mã hóa đầu cuối).",
+        "height": 768,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1472,
+        -32
+      ],
+      "id": "cee2d643-f196-4e77-ad32-ff6ced4ab168",
+      "name": "Sticky Note6"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Send Sticker\n`Gửi sticker (user)`\n`Message → Send Sticker`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Sticker\n- **Sticker ID (bắt buộc)**: ID sticker cần gửi",
+        "height": 768,
+        "width": 464,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1984,
+        -32
+      ],
+      "id": "ca286d5d-5b63-457a-b30c-f36b6968f619",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Set Message Reaction\n`Thả cảm xúc (user)`\n`Message → Set Message Reaction`\n# Reaction\n- **Message ID (bắt buộc)**: ID của tin nhắn  \n- **Reaction**: Emoji phản ứng _(để trống = xóa reaction)_\n",
+        "height": 768,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2464,
+        -32
+      ],
+      "id": "3a1e91e1-7768-450b-982e-837265648fe2",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Forward Attachment\n`Chuyển tiếp attachment theo message ID (user)`\n`Message → Forward Attachment`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Attachment\n- **Forwarded Message ID (bắt buộc)**: ID tin nhắn chứa attachment cần chuyển tiếp",
+        "height": 768,
+        "width": 464,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2976,
+        -32
+      ],
+      "id": "eee2009a-fa2a-470a-a959-5c17c8356baa",
+      "name": "Sticky Note5"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Unsend Message\n`Thu hồi tin nhắn (user)`\n`Message → Unsend Message`\n# Message\n- **Message ID (bắt buộc)**: ID của tin nhắn\n",
+        "height": 448,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1472,
+        752
+      ],
+      "id": "f599dc28-3846-4ba1-b05f-e32572c4ddf9",
+      "name": "Sticky Note7"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Delete Message\n`Xóa tin nhắn (user)`\n`Message → Delete Message`\n# Message\n- **Message ID(s) (bắt buộc)**: ID tin nhắn cần xóa _(có thể nhiều, phân tách bằng dấu phẩy)_\n",
+        "height": 448,
+        "width": 464,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1984,
+        752
+      ],
+      "id": "622b6d8f-d18d-481f-b203-ce4481548f5c",
+      "name": "Sticky Note8"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Edit Message\n`Sửa nội dung tin nhắn (user)`\n`Message → Edit Message`\n# Message\n- **Message ID (bắt buộc)**: ID tin nhắn cần sửa  \n- **New Message (bắt buộc)**: Nội dung mới\n",
+        "height": 448,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2464,
+        752
+      ],
+      "id": "36e372ca-9952-4198-ae5b-6bae0eeaf4ba",
+      "name": "Sticky Note9"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Mark All as Read\n`Đánh dấu đọc tất cả (user)`\n`Message → Mark All as Read`\n# Parameters\n- **Không cần tham số**\n",
+        "height": 448,
+        "width": 464,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2976,
+        752
+      ],
+      "id": "62d53b15-ff21-4371-92bd-c7a9ab563940",
+      "name": "Sticky Note10"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Mark as Seen\n`Đánh dấu đã xem (user)`\n`Message → Mark as Seen`\n# Options\n- **Seen Timestamp (ms)**: Mốc thời gian (milliseconds). `0` = dùng thời gian hiện tại\n",
+        "height": 512,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1472,
+        1216
+      ],
+      "id": "812abb77-2e19-496d-abca-9db106076a02",
+      "name": "Sticky Note11"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Mark as Delivered\n`Đánh dấu đã gửi (user)`\n`Message → Mark as Delivered`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Message\n- **Message ID (bắt buộc)**: ID của tin nhắn\n",
+        "height": 512,
+        "width": 464,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1984,
+        1216
+      ],
+      "id": "638f1419-741d-4533-9d42-81b9dbec9bb8",
+      "name": "Sticky Note12"
+    },
+    {
+      "parameters": {
+        "content": "# Message: Resolve Photo URL\n`Lấy URL ảnh (user)`\n`Message → Resolve Photo URL`\n# Photo\n- **Photo ID (bắt buộc)**: ID của ảnh cần resolve URL\n",
+        "height": 512,
+        "width": 496,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2464,
+        1216
+      ],
+      "id": "78a8c314-469b-4635-a01e-003280c3c8c2",
+      "name": "Sticky Note13"
+    },
+    {
+      "parameters": {
+        "resource": "users"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3984,
+        256
+      ],
+      "id": "c81b8ec7-c3d2-4b16-8752-b531da72705b",
+      "name": "Get User Info"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "resolveUserId"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4464,
+        256
+      ],
+      "id": "600a4f20-3efa-48c1-a665-a2b6aef43f36",
+      "name": "Resolve Name To User ID"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "follow"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4944,
+        256
+      ],
+      "id": "f6004a61-f07f-4700-8ec4-719b34a598bc",
+      "name": "Follow / Unfollow"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "friendRequests"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3936,
+        800
+      ],
+      "id": "84ab3c38-6959-4d60-b7ad-f565cece25fa",
+      "name": "Friend Requests"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "friendAccept"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4464,
+        800
+      ],
+      "id": "8ba7715b-4be7-4f98-a436-e41c35a234fc",
+      "name": "Friend Accept"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "friendList"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4960,
+        800
+      ],
+      "id": "0b366d2c-6184-4b8b-87e9-9c7e966d24b4",
+      "name": "Friend List"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "friendSuggestList"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3952,
+        1392
+      ],
+      "id": "e10633e5-b2e6-401f-905f-a6832d647a51",
+      "name": "Friend Suggestions"
+    },
+    {
+      "parameters": {
+        "resource": "users",
+        "operation": "friendSuggestRequest"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4448,
+        1392
+      ],
+      "id": "261b7125-8828-4d72-9bb9-cbe63d0f7732",
+      "name": "Friend Suggest Request"
+    },
+    {
+      "parameters": {
+        "content": "# User: Get User Info\n`Lấy thông tin người dùng từ User ID`\n`User → Get User Info`\n# Target\n- **User ID (bắt buộc)**: ID / vanity / URL người dùng cần lấy info\n# Parameters\n- **Use Payload**: Bật để dùng API `chat/user_info` _(nhanh và ít tài nguyên, có thể sai giới tính; gợi ý: bật để có kết quả nhanh hơn)_\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3776,
+        -64
+      ],
+      "id": "15fdae8a-c380-427d-be91-6512e9ef50ed",
+      "name": "Sticky Note14"
+    },
+    {
+      "parameters": {
+        "content": "# User: Resolve Name To User ID\n`Lấy User ID từ Name hoặc Link Facebook`\n`User → Resolve Name To User ID`\n# Target\n- **Name or Link (bắt buộc)**: Name hoặc link Facebook để lấy ID\n# Gợi ý\n- Nút này sử dụng API từ **id.traodoisub.com**\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4272,
+        -64
+      ],
+      "id": "74bd67af-bd98-4780-8d63-231a429120ec",
+      "name": "Sticky Note15"
+    },
+    {
+      "parameters": {
+        "content": "# User: Follow / Unfollow\n`Theo dõi hoặc bỏ theo dõi`\n`User → Follow / Unfollow`\n# Target\n- **User ID (bắt buộc)**: ID người dùng\n# Options\n- **Follow**: Bật để follow, tắt để unfollow\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4768,
+        -64
+      ],
+      "id": "6a474430-e0e5-421b-9740-76f071de9bda",
+      "name": "Sticky Note16"
+    },
+    {
+      "parameters": {
+        "content": "# User: Friend Requests\n`Danh sách lời mời`\n`User → Friend Requests`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3776,
+        480
+      ],
+      "id": "f63492d8-3589-4430-985d-fe80170d9806",
+      "name": "Sticky Note17"
+    },
+    {
+      "parameters": {
+        "content": "# User: Friend Accept\n`Chấp nhận lời mời`\n`User → Friend Accept`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Identifier (bắt buộc)**: User ID hoặc tên (đối với accept)\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4272,
+        480
+      ],
+      "id": "d0f8421a-6485-4d32-adeb-5e238889d1e5",
+      "name": "Sticky Note18"
+    },
+    {
+      "parameters": {
+        "content": "# User: Friend List\n`Danh sách bạn bè`\n`User → Friend List`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **User ID (optional)**: Để trống = user hiện tại\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4768,
+        480
+      ],
+      "id": "33f1f39c-35da-42eb-8270-41e7b6bea7ce",
+      "name": "Sticky Note19"
+    },
+    {
+      "parameters": {
+        "content": "# User: Friend Suggestions\n`Gợi ý bạn bè`\n`User → Friend Suggestions`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Options\n- **Limit**: Số lượng gợi ý\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3776,
+        1024
+      ],
+      "id": "86cdec30-fb8a-4664-a99d-cb8384534a57",
+      "name": "Sticky Note20"
+    },
+    {
+      "parameters": {
+        "content": "# User: Friend Suggest Request\n`Gửi lời mời kết bạn`\n`User → Friend Suggest Request`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **User ID (bắt buộc)**: ID người dùng để gửi lời mời kết bạn\n",
+        "height": 528,
+        "width": 480,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4272,
+        1024
+      ],
+      "id": "7ea1ce0d-fda4-45a4-820d-6dfcd2c0a746",
+      "name": "Sticky Note21"
+    },
+    {
+      "parameters": {
+        "content": "# Message",
+        "height": 1888,
+        "width": 2000
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1456,
+        -144
+      ],
+      "id": "21bd6c95-b03f-4bd4-bbd4-4abaa4cd3646",
+      "name": "Sticky Note22"
+    },
+    {
+      "parameters": {
+        "content": "# User",
+        "height": 1712,
+        "width": 1504,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3760,
+        -144
+      ],
+      "id": "5c4fb834-8049-4e98-bbda-a662a3bd81b1",
+      "name": "Sticky Note23"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Send Message": {
+      "main": [
+        [
+          {
+            "node": "Send Sticker",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Sticker": {
+      "main": [
+        [
+          {
+            "node": "Set Message Reaction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Message Reaction": {
+      "main": [
+        [
+          {
+            "node": "Forward Attachment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Forward Attachment": {
+      "main": [
+        []
+      ]
+    },
+    "Unsend Message": {
+      "main": [
+        [
+          {
+            "node": "Delete Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Delete Message": {
+      "main": [
+        [
+          {
+            "node": "Edit Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Message": {
+      "main": [
+        [
+          {
+            "node": "Mark All as Read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark All as Read": {
+      "main": [
+        []
+      ]
+    },
+    "Mark as Seen": {
+      "main": [
+        [
+          {
+            "node": "Mark as Delivered",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark as Delivered": {
+      "main": [
+        [
+          {
+            "node": "Resolve Photo URL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get User Info": {
+      "main": [
+        [
+          {
+            "node": "Resolve Name To User ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resolve Name To User ID": {
+      "main": [
+        [
+          {
+            "node": "Follow / Unfollow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow / Unfollow": {
+      "main": [
+        []
+      ]
+    },
+    "Friend Requests": {
+      "main": [
+        [
+          {
+            "node": "Friend Accept",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Friend Accept": {
+      "main": [
+        [
+          {
+            "node": "Friend List",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Friend List": {
+      "main": [
+        []
+      ]
+    },
+    "Friend Suggestions": {
+      "main": [
+        [
+          {
+            "node": "Friend Suggest Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "9d05995d-8cfc-4ca3-9efb-f190ac2c0307",
+  "meta": {
+    "instanceId": "63c06216e7fd7f02b61456f227bef7eb1e6fa276273e3d3cae12f3476ce180ab"
+  },
+  "id": "662qFaVc5en80cDQ",
+  "tags": []
+}

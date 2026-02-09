@@ -8,14 +8,14 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        -592,
-        848
+        1472,
+        2000
       ],
-      "id": "33a52796-0128-4628-a272-688d3af50c01",
+      "id": "f761c76d-5c4f-4ab8-b1ee-0b2e45225d83",
       "name": "Zalo Login By QR",
       "credentials": {
         "n8nZaloApi": {
-          "id": "TLNcHVr5pe1oIx3Q",
+          "id": "w6i6SsEXluzbmmx6",
           "name": "codedao12 - n8n account"
         }
       }
@@ -28,11 +28,11 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        -624,
-        -112
+        1440,
+        1040
       ],
       "typeVersion": 1,
-      "id": "a6918bcf-b3b6-4aac-9a3b-3f3f50efd9c6",
+      "id": "26e6cd9e-e7ac-42b6-86d9-b8b204dadd2e",
       "name": "Sticky Note"
     },
     {
@@ -43,11 +43,11 @@
       },
       "type": "n8n-nodes-base.stickyNote",
       "position": [
-        -624,
-        -848
+        1440,
+        304
       ],
       "typeVersion": 1,
-      "id": "6e05b6fd-c807-4dd6-b49c-f35fc1b27d9d",
+      "id": "63a2cc76-072c-476d-8d76-c02b65b109f9",
       "name": "Sticky Note1"
     },
     {
@@ -57,10 +57,10 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        -336,
-        848
+        1728,
+        2000
       ],
-      "id": "32369041-50e4-4665-9d3f-e7fd3156be18",
+      "id": "0ff8a51b-54ff-4cc0-aa96-db1964e5521e",
       "name": "Xóa tài khoản đang lưu"
     },
     {
@@ -73,10 +73,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        976,
-        -464
+        1440,
+        2288
       ],
-      "id": "8d6d4e4b-5e90-4203-b03a-6c6af738290a",
+      "id": "2e4e2da6-544d-4c6c-8699-aa515d5d4998",
       "name": "Note1"
     },
     {
@@ -89,15 +89,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1024,
-        -384
+        1488,
+        2368
       ],
-      "id": "b3cfc6eb-f222-425d-8c71-50188d0d6c81",
+      "id": "8ebe2790-01d7-41e3-9858-2bddc24cbf17",
       "name": "User Messages",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -111,10 +111,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1248,
-        -464
+        1712,
+        2288
       ],
-      "id": "c0b26454-9072-4fbb-99a8-e7f2ef8230fe",
+      "id": "eb22ddc1-c613-44c7-895b-a69123871b17",
       "name": "Note"
     },
     {
@@ -127,10 +127,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1520,
-        -464
+        1984,
+        2288
       ],
-      "id": "9a2b2d53-3e93-41c4-bb60-1c9bb86e5816",
+      "id": "6d528c6a-8fab-49a7-b831-63ac7c04340a",
       "name": "Note2"
     },
     {
@@ -143,10 +143,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        976,
-        -208
+        1440,
+        2544
       ],
-      "id": "226c6869-58fc-4299-85fc-8f60cdf863cb",
+      "id": "13ba3fd6-4e17-472b-8adc-22e18a647d29",
       "name": "Note3"
     },
     {
@@ -159,10 +159,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1248,
-        -208
+        1712,
+        2544
       ],
-      "id": "8dd3e248-ca00-4369-aeb6-b9b698cd9f0b",
+      "id": "1974fbf0-b8c7-424f-bdf6-97035b3833a7",
       "name": "Note4"
     },
     {
@@ -175,10 +175,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1520,
-        -208
+        1984,
+        2544
       ],
-      "id": "dd4b8a32-3294-459d-a3be-9d109efd27a6",
+      "id": "14efb171-8cd8-4797-80b1-6ef3f3a73006",
       "name": "Note5"
     },
     {
@@ -191,10 +191,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        976,
-        48
+        1440,
+        2800
       ],
-      "id": "81f09e67-08e2-4af4-8131-f3baeca2c9e9",
+      "id": "8220d381-10e8-4b3d-b35f-59e91ee70277",
       "name": "Note6"
     },
     {
@@ -207,10 +207,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1248,
-        48
+        1712,
+        2800
       ],
-      "id": "af16fbe3-3b0e-4239-b22e-a59e016b334f",
+      "id": "ec6bb030-b2bb-4b9b-b441-bbce4bc9d6ad",
       "name": "Note7"
     },
     {
@@ -223,10 +223,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1520,
-        48
+        1984,
+        2800
       ],
-      "id": "20a2c013-4cf5-45b4-bdf6-4297b6d7e78e",
+      "id": "c4fa1732-3cd6-4157-88d1-a3c461a4ec13",
       "name": "Note8"
     },
     {
@@ -238,15 +238,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1040,
-        -128
+        1504,
+        2624
       ],
-      "id": "39a1b647-7f78-4031-a708-2c93fd7b219a",
+      "id": "1a23549d-88d4-4931-a3d5-ecb4ea0d1d4b",
       "name": "Friend Event",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -259,15 +259,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1584,
-        -384
+        2048,
+        2368
       ],
-      "id": "ed6a151c-db9a-479c-82d6-3b0644e92f1e",
+      "id": "83552642-6303-4cb2-b0ad-f8eff09a42e0",
       "name": "Group Event",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -280,15 +280,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1312,
-        -384
+        1776,
+        2368
       ],
-      "id": "63aaf56c-cfab-4936-adcc-86f6d79ae400",
+      "id": "7e3b5e54-e62a-4df9-83ed-af423f698aaf",
       "name": "Group Messages",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -301,15 +301,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1312,
-        -128
+        1776,
+        2624
       ],
-      "id": "f34a4424-7cfa-42c6-be15-4d86d1d0f426",
+      "id": "31f99f92-c7a9-4fae-af8a-1b6681c8ef8b",
       "name": "Undo",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -322,15 +322,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1584,
-        -128
+        2048,
+        2624
       ],
-      "id": "513633a9-c636-4308-b2bb-5b7d99e11bbc",
+      "id": "26cfb87e-aae6-4ded-8f4b-15140d959dcc",
       "name": "Typing",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -343,15 +343,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1040,
-        128
+        1504,
+        2880
       ],
-      "id": "199c7379-7229-4c4d-b688-e2ad7424054a",
+      "id": "7f37b98b-aff6-4c9d-a42b-65166a907951",
       "name": "Reaction",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -364,15 +364,15 @@
       "type": "n8n-nodes-ultimate.zaloTrigger",
       "typeVersion": 1,
       "position": [
-        1312,
-        128
+        1776,
+        2880
       ],
-      "id": "37eb7430-084c-4315-956c-554c63fcc152",
+      "id": "dad3d1a6-9fd7-49af-9a55-93807e26c001",
       "name": "Seen Message",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -386,10 +386,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        976,
-        -544
+        1440,
+        2208
       ],
-      "id": "dc7b1c67-0ef2-4c1c-aea6-9a6849b62b94",
+      "id": "59aa0234-1030-414a-a1d6-f061fd03d51c",
       "name": "Sticky Note2"
     },
     {
@@ -402,10 +402,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1792,
-        -544
+        2256,
+        2208
       ],
-      "id": "10d45b22-f42a-4b19-ba85-a3fd7604620e",
+      "id": "ebed6920-0d3b-4953-a49e-49ab9a2b23ab",
       "name": "Sticky Note3"
     },
     {
@@ -418,10 +418,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        144,
-        -112
+        2208,
+        1040
       ],
-      "id": "cea0bca5-ea9e-45a3-979c-054490bae6ef",
+      "id": "80aa827c-7956-4a42-a6ce-06eb426e4ea3",
       "name": "Sticky Note4"
     },
     {
@@ -434,10 +434,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        -624,
-        400
+        1440,
+        1552
       ],
-      "id": "67887073-b258-4549-89b4-ce5f883f3e20",
+      "id": "43a0f382-95be-43b8-90aa-8061a5525eee",
       "name": "Sticky Note5"
     },
     {
@@ -461,15 +461,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3152,
-        -528
+        3744,
+        304
       ],
-      "id": "671b4354-80b7-46ed-ad9c-7dfce40a8059",
+      "id": "c2b88548-da37-4db1-9f4a-ba25d94ef2e6",
       "name": "Send Message",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -481,15 +481,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3728,
-        -528
+        4320,
+        304
       ],
-      "id": "3e16498c-2639-456c-a534-b495d5debba0",
+      "id": "10903ac0-f098-4e4e-af5f-1b75ca2e0cbd",
       "name": "Send Voice",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -501,15 +501,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        4304,
-        -528
+        4896,
+        304
       ],
-      "id": "0169ccf6-571c-4f5f-978f-5508ef1443e3",
+      "id": "7ec0bd4e-a4aa-446b-82b2-8aae1fb9f7bb",
       "name": "Send Video",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -521,15 +521,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        4880,
-        -528
+        5472,
+        304
       ],
-      "id": "3411d463-3d2e-41dc-83fa-f6a8078425c5",
+      "id": "cfb46486-2d2f-485a-bcff-e4f9ad71c588",
       "name": "Send Sticker",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -541,15 +541,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        5472,
-        -528
+        6064,
+        304
       ],
-      "id": "4530ed13-b018-47f6-90e1-115df300157d",
+      "id": "5e67729b-ebf7-45fe-b6be-ff7bfbe41926",
       "name": "Send Reaction",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -561,15 +561,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        6032,
-        -528
+        6624,
+        304
       ],
-      "id": "9311b972-8ca1-4d07-93ff-4790443134e3",
+      "id": "23c112af-bd40-4f72-8dd8-d278a5b83032",
       "name": "Send Link",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -581,15 +581,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        6608,
-        -528
+        7200,
+        304
       ],
-      "id": "9e39de10-947a-474c-a36f-16ab10b32b83",
+      "id": "b4db6db0-3e54-49fe-95f4-a6b8b14261bd",
       "name": "Send Card",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -601,15 +601,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        7184,
-        -528
+        7776,
+        304
       ],
-      "id": "6636ab8f-9e96-4568-9569-27feebf12671",
+      "id": "439ad8dd-579f-480e-ba97-8e8bcc61ce44",
       "name": "Zalo Send Bank Card",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -621,15 +621,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        7776,
-        -528
+        8368,
+        304
       ],
-      "id": "0842a056-7246-4981-8f0e-ec4e78b06ba5",
+      "id": "7530486a-2a73-42eb-bb28-ef266083f9fd",
       "name": "Typing Event",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -642,10 +642,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        2768,
-        -544
+        3360,
+        288
       ],
-      "id": "a7c5f9c6-2918-4dae-a970-e7bfc8aef3e8",
+      "id": "81901989-858f-4d7d-9cc0-36c8c85c47cd",
       "name": "Sticky Note6"
     },
     {
@@ -658,10 +658,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        3344,
-        -544
+        3936,
+        288
       ],
-      "id": "64c267cf-9a9f-44ac-882f-4707c2800ade",
+      "id": "a85dcdec-6ade-46ad-8c49-625c3d023d2c",
       "name": "Sticky Note7"
     },
     {
@@ -673,10 +673,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        3920,
-        -544
+        4512,
+        288
       ],
-      "id": "8c0167e7-1c70-4f58-8063-73767b973062",
+      "id": "3d5a08bf-d137-49a8-bc7f-72e910e9fc36",
       "name": "Sticky Note8"
     },
     {
@@ -689,10 +689,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        4496,
-        -544
+        5088,
+        288
       ],
-      "id": "f2fa0797-07a7-4d5b-8d6b-53589d0984a6",
+      "id": "92723968-7657-4284-b1b9-e246a7b92278",
       "name": "Sticky Note9"
     },
     {
@@ -704,10 +704,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        5072,
-        -544
+        5664,
+        288
       ],
-      "id": "d86bbd4b-5817-47d5-9df3-5578262d447e",
+      "id": "3eb61567-2672-4c0c-9e60-ff17e04596fc",
       "name": "Sticky Note10"
     },
     {
@@ -720,10 +720,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        5648,
-        -544
+        6240,
+        288
       ],
-      "id": "2ce3423a-720b-4ea8-a2c2-2f5feb211ded",
+      "id": "5c490e40-9187-4ac7-93b5-b1f18d7ea707",
       "name": "Sticky Note11"
     },
     {
@@ -735,10 +735,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        6224,
-        -544
+        6816,
+        288
       ],
-      "id": "447dd979-f6e7-4210-8005-8640018fd899",
+      "id": "e77c6dbe-1029-40c5-a2c2-0eb98198b5b0",
       "name": "Sticky Note12"
     },
     {
@@ -751,10 +751,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        6800,
-        -544
+        7392,
+        288
       ],
-      "id": "99f0faaf-332d-43c5-9724-8d6f77eeb8dc",
+      "id": "5c319e25-1c33-4f0c-8138-dfc1c685af2a",
       "name": "Sticky Note13"
     },
     {
@@ -766,10 +766,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        7376,
-        -544
+        7968,
+        288
       ],
-      "id": "b15f5eed-7c15-44dc-b28d-636171a79f90",
+      "id": "bf2b80ca-8712-4a29-b178-2ae3b7864559",
       "name": "Sticky Note14"
     },
     {
@@ -779,15 +779,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3280,
-        1056
+        3872,
+        1888
       ],
-      "id": "2241c08e-a6c4-4262-9196-27d5f40ac534",
+      "id": "5d496a46-e51a-4550-9fc1-f41cadef5bca",
       "name": "Upload file nhận lại url",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -799,15 +799,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3984,
-        1056
+        4576,
+        1888
       ],
-      "id": "23b677bf-3800-45e1-afe0-65124921ccb9",
+      "id": "a5d188d6-5960-4d04-b0cf-6e0836710120",
       "name": "Parse Link",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -821,10 +821,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        2768,
-        1040
+        3360,
+        1872
       ],
-      "id": "0a5ea7fc-1b50-4225-9c41-522991b7bccd",
+      "id": "b334b2f6-cbea-43a2-988a-ddca94d400d9",
       "name": "Sticky Note15"
     },
     {
@@ -837,10 +837,10 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        3472,
-        1040
+        4064,
+        1872
       ],
-      "id": "f557d16f-3b03-4b06-9dcc-cb2c6810ad10",
+      "id": "3c5e3400-54e5-49f8-82c4-dc93fb65ba23",
       "name": "Sticky Note16"
     },
     {
@@ -848,15 +848,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        2768,
-        2640
+        3568,
+        3456
       ],
-      "id": "4e0af49b-4615-4f5e-89eb-0a87a94fc206",
+      "id": "8f7d6cfb-ff6f-484a-a1bc-e71a99479a5a",
       "name": "Tìm người dùng theo user ID",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -867,15 +867,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3280,
-        2640
+        4080,
+        3456
       ],
-      "id": "6480427b-20d3-41dd-a919-edafc29e8b44",
+      "id": "2896cd5c-a564-40bf-9256-d46f7b65669a",
       "name": "Tìm người dùng theo số điện thoại",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -886,15 +886,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        3776,
-        2640
+        4576,
+        3456
       ],
-      "id": "7678ddb9-7457-4c5a-95e1-025a449e7523",
+      "id": "458e8e74-7e2f-4799-af21-f3ac0b0c8843",
       "name": "Lấy danh sách bạn bè",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -905,15 +905,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        4304,
-        2640
+        5104,
+        3456
       ],
-      "id": "1f33ac1d-6d4f-40e7-9474-11c60ae414fd",
+      "id": "26ac1beb-b054-4fc5-bdfa-fdd72bcbb1f9",
       "name": "Lấy danh sách lời mời đã gửi",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -924,15 +924,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        4816,
-        2640
+        5616,
+        3456
       ],
-      "id": "55b1fb0f-d837-4903-b5d8-e93d7a5a04cb",
+      "id": "e2588e77-3991-4024-828c-e48be2daf507",
       "name": "Lấy danh sách gợi ý kết bạn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -943,15 +943,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        5312,
-        2640
+        6112,
+        3456
       ],
-      "id": "da838f1a-8317-41e0-b5eb-296ba7824f67",
+      "id": "88bc1a78-8242-401f-884f-29946d0c6b92",
       "name": "Gửi/Huỷ lời mời kết bạn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -962,15 +962,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        5824,
-        2640
+        6624,
+        3456
       ],
-      "id": "e0fe6b72-a428-4bf0-9d42-64b6d01f4047",
+      "id": "d075cd9d-9532-4116-82bc-71a8c0399b1b",
       "name": "Chấp nhận/Từ chối lời mời kết bạn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -981,15 +981,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        6336,
-        2640
+        7136,
+        3456
       ],
-      "id": "71aeb301-b2cd-49cb-9be2-71a6dbddca28",
+      "id": "51448dae-95ca-4de7-a0a3-45ab01bb8b3a",
       "name": "Lấy trạng thái lời mời kết bạn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1000,15 +1000,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        6880,
-        2640
+        7680,
+        3456
       ],
-      "id": "f17e05de-479f-4769-b07e-70aa22f9b964",
+      "id": "f29ee7c0-efb3-4614-bebe-64603c7c9529",
       "name": "Xóa bạn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1019,15 +1019,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        7376,
-        2640
+        8176,
+        3456
       ],
-      "id": "1ef3df89-a8ea-41e2-989d-90b441a66f19",
+      "id": "2e7c0e8d-53c6-4e96-b398-352d4240aba5",
       "name": "Đổi tên gợi nhớ của người dùng",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1038,15 +1038,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        7872,
-        2640
+        8672,
+        3456
       ],
-      "id": "2b974e0d-6fc8-435b-84fa-d3517c799d7e",
+      "id": "c0b4595d-0125-4e59-83da-8bfc8d51da0d",
       "name": "Xóa tên gợi nhớ",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1057,15 +1057,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        8384,
-        2640
+        9184,
+        3456
       ],
-      "id": "636422be-d088-485f-aa6a-fbd1fbbac28f",
+      "id": "9fd7f559-0cb5-4ab3-a4f1-d021591c8d21",
       "name": "Lấy QR người dùng",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1076,15 +1076,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        8896,
-        2640
+        9696,
+        3456
       ],
-      "id": "b47e976f-630c-47ab-ac3f-162c326498d9",
+      "id": "16c68742-2018-417b-a33e-09fc2fd4f66d",
       "name": "Chặn/Bỏ chặn người dùng",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1095,15 +1095,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        9408,
-        2640
+        10208,
+        3456
       ],
-      "id": "3adfd99f-3940-41b8-ab98-0eefffa3a418",
+      "id": "0ff03b2b-43b0-430f-aba0-b9b8d21f139a",
       "name": "Chặn/Bỏ chặn xem nhật ký",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1114,15 +1114,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        9936,
-        2640
+        10736,
+        3456
       ],
-      "id": "9310e680-f90e-4d8c-b6b6-605d775da6c3",
+      "id": "099b51d8-f5bf-4fbb-85e2-e1a642c56d91",
       "name": "Đánh dấu tin nhắn chưa đọc",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1133,15 +1133,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        10432,
-        2640
+        11232,
+        3456
       ],
-      "id": "87ea6a45-723a-45ba-a2c0-9cecb276f8c2",
+      "id": "0fd33d57-bbe7-4349-8a76-c154b8cfdfc0",
       "name": "Lấy trạng thái hoạt động của người dùng",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1152,15 +1152,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        10944,
-        2640
+        11744,
+        3456
       ],
-      "id": "a9871a55-9797-46da-a454-d19dc392ed9d",
+      "id": "f07628ae-cfba-408e-8b11-e06b51349a01",
       "name": "Lấy danh sách hội thoại đã ghim",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1171,15 +1171,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        11584,
-        2640
+        12384,
+        3456
       ],
-      "id": "7f504792-170b-48a5-9a49-79f1e00ec126",
+      "id": "0da9ceb3-03bf-4dfc-8803-6df156a25623",
       "name": "Tắt hoặc bật thông báo",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1190,15 +1190,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        11968,
-        2640
+        12768,
+        3456
       ],
-      "id": "4729e9a5-d3db-4651-9f61-7b69624986ac",
+      "id": "6bd50dac-2dd0-44c8-9ca0-b717fc6710ed",
       "name": "Lấy danh sách tắt thông báo",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1209,15 +1209,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        12480,
-        2640
+        13280,
+        3456
       ],
-      "id": "06667a4d-41cc-466b-a2bb-409a81a2ea6f",
+      "id": "49c84e99-c5fb-48ca-8847-dac7290ed22b",
       "name": "Xóa tin nhắn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1228,15 +1228,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        13136,
-        2640
+        13936,
+        3456
       ],
-      "id": "0b8a4ae2-d227-44ca-b682-5344177d2a57",
+      "id": "e7698fd5-9c61-4747-a38e-86bee1dd46f6",
       "name": "Thu hồi tin nhắn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1247,15 +1247,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        13520,
-        2640
+        14448,
+        3456
       ],
-      "id": "dbe61dc0-2087-46fd-bcc5-7d1bf7c2e761",
+      "id": "1399263a-9496-45c8-ae19-c2f8b1703424",
       "name": "Chuyển tiếp tin nhắn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1266,15 +1266,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        14016,
-        2640
+        14816,
+        3456
       ],
-      "id": "08af19b2-c22c-4b93-9db1-f979db08e973",
+      "id": "1a8dcb0e-5409-41e5-8581-f37d8869b6d4",
       "name": "Tạo nhắc hẹn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1285,15 +1285,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        14528,
-        2640
+        15328,
+        3456
       ],
-      "id": "b2556df7-b802-4c68-b2cd-d39eb217fe5c",
+      "id": "f9a9a529-8bdb-4413-8fe8-589e8586ae99",
       "name": "Xóa nhắc hẹn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1304,15 +1304,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        15040,
-        2640
+        15984,
+        3456
       ],
-      "id": "2b22015b-378f-4b70-9922-77d694fb32b0",
+      "id": "a5d1722d-79f9-4ea0-8148-3c57471de100",
       "name": "Chỉnh sửa nhắc hẹn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1323,15 +1323,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        15568,
-        2640
+        16368,
+        3456
       ],
-      "id": "7e5290ba-c29f-4b1c-bb17-bc109b335d52",
+      "id": "0ecb1904-22da-43c9-a7f1-4d8b6c30be7e",
       "name": "Lấy danh sách nhắc hẹn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1342,15 +1342,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        16080,
-        2640
+        16880,
+        3456
       ],
-      "id": "49b5db70-1c7b-4776-a10f-28f47e6eef78",
+      "id": "e2c2ca7a-3ca6-46ea-bae8-335540a1c051",
       "name": "Lấy danh sách phản hồi nhắc hẹn",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1361,15 +1361,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        16544,
-        2640
+        17376,
+        3456
       ],
-      "id": "ffe41c67-cf1d-405f-b878-4dab6fcbce0e",
+      "id": "e69f95f4-6754-4385-8e25-d563971f03bd",
       "name": "Lấy thông tin tài khoản",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1380,15 +1380,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        17072,
-        2640
+        17872,
+        3456
       ],
-      "id": "9b254756-3c99-4fd8-837d-4378f29209e8",
+      "id": "9d0f247b-bb3e-46c1-941c-2a419fb78bab",
       "name": "Tài khoản: Lấy ngữ cảnh hiện tại",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1399,15 +1399,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        17600,
-        2640
+        18528,
+        3456
       ],
-      "id": "157a3c8e-360e-4ca9-8a7b-f998e517278a",
+      "id": "fee96c77-4a30-4715-9f75-21056c011a1d",
       "name": "Tài khoản: Lấy tin nhắn đến cũ",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1418,15 +1418,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        18128,
-        2640
+        18928,
+        3456
       ],
-      "id": "d2bd7207-64a0-435b-b9bd-e9e3cfbeefc8",
+      "id": "cfc11d40-5d60-464d-a9cd-e6a4e4981045",
       "name": "Tài khoản: Cập nhật avatar",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1437,15 +1437,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        18624,
-        2640
+        19424,
+        3456
       ],
-      "id": "57f1f338-57ef-4384-86be-31a548d6b5a1",
+      "id": "77734974-9a01-4512-803e-3cf33b981e06",
       "name": "Tài khoản: Xóa avatar",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1456,15 +1456,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        19136,
-        2640
+        19936,
+        3456
       ],
-      "id": "93c66486-ec4d-4d2b-b0df-20ba1b4497e7",
+      "id": "eef50959-0279-4d37-be37-ef2ba8a90716",
       "name": "Tài khoản: Cập nhật thông tin",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1476,15 +1476,15 @@
       "type": "n8n-nodes-ultimate.zalo",
       "typeVersion": 1,
       "position": [
-        19632,
-        2640
+        20432,
+        3456
       ],
-      "id": "3e109f04-c089-425a-8d24-5c556c2cc26d",
+      "id": "49cfa86a-7513-45ee-a5b1-4124b5ee2c89",
       "name": "Tài khoản: Cài đặt quyền riêng tư",
       "credentials": {
         "zaloApi": {
-          "id": "6ZZ4AzP9dlgHjZzP",
-          "name": "036726xx _ Dũng _ 02:51 08/02"
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
         }
       }
     },
@@ -1498,26 +1498,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        2560,
-        1984
+        3360,
+        2800
       ],
-      "id": "9c587e46-b72b-44a2-a2a0-3a1736a33ebf",
+      "id": "2072d3ea-cbb1-4adb-b6fd-d87ebebaa356",
       "name": "Sticky Note17"
     },
     {
       "parameters": {
         "content": "# Tìm Người Dùng Theo Số Điện Thoại\n`Tìm người dùng theo số điện thoại`\n\n`ser Action → Tìm Người Dùng Theo Số Điện Thoại`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Phone Number (bắt buộc)**: Số điện thoại cần tìm kiếm (có hạn mức mỗi ngày)\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày ~50.\n- Spam sẽ làm tài khoản bị hạn chế.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        3072,
-        1984
+        3872,
+        2800
       ],
-      "id": "a9de266d-acf9-4df4-9453-dcef87331d32",
+      "id": "04a5cc62-e1ed-42ee-ae48-b6692f4af7e9",
       "name": "Sticky Note18"
     },
     {
@@ -1530,26 +1529,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        3584,
-        1984
+        4384,
+        2800
       ],
-      "id": "3ea76cda-04cc-4034-a714-22bc0fe14bf2",
+      "id": "324006e0-17ac-461a-92e5-643471a14fc5",
       "name": "Sticky Note19"
     },
     {
       "parameters": {
         "content": "# Lấy Danh sách Lời Mời Đã Gửi\n`Lấy Danh sách Lời Mời Đã Gửi`\n\n`User Action → Lấy Danh sách Lời Mời Đã Gửi`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        4096,
-        1984
+        4896,
+        2800
       ],
-      "id": "546ea4f2-6458-4a54-9ae7-d8b2e614070a",
+      "id": "1f1be2af-e97c-4136-989d-4ea01a1dd9cb",
       "name": "Sticky Note20"
     },
     {
@@ -1562,26 +1560,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        4608,
-        1984
+        5408,
+        2800
       ],
-      "id": "8b94fc87-8b18-4e08-aa15-b77ce2b9b145",
+      "id": "51b20f56-93d0-4360-a430-2b06767d2854",
       "name": "Sticky Note21"
     },
     {
       "parameters": {
         "content": "# Gửi/Huỷ Lời Mời Kết Bạn\n`Gửi/Huỷ Lời Mời Kết Bạn`\n\n`User Action → Gửi/Huỷ Lời Mời Kết Bạn`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Message\n- **Message (bắt buộc)**: Tin nhắn kèm theo lời mời kết bạn\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        5120,
-        1984
+        5920,
+        2800
       ],
-      "id": "a26ae58b-6091-4a3b-b53e-bbee0b4a7992",
+      "id": "32037f02-c21d-45b9-a372-4efa0075b756",
       "name": "Sticky Note22"
     },
     {
@@ -1594,26 +1591,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        5632,
-        1984
+        6432,
+        2800
       ],
-      "id": "93e7bf7c-f086-48a2-9059-48b87b656857",
+      "id": "715e083b-79ff-4821-b04e-d98558bff191",
       "name": "Sticky Note23"
     },
     {
       "parameters": {
         "content": "# Trạng Thái Lời Mời Kết Bạn\n`Trạng Thái Lời Mời Kết Bạn`\n\n`User Action → Trạng Thái Lời Mời Kết Bạn`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        6144,
-        1984
+        6944,
+        2800
       ],
-      "id": "555fdd48-262e-402a-8830-6e90e7383919",
+      "id": "01df3276-b3bd-45a6-9474-e7a3ddab16be",
       "name": "Sticky Note24"
     },
     {
@@ -1626,26 +1622,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        6656,
-        1984
+        7456,
+        2800
       ],
-      "id": "e6673c33-0328-4fe8-b6f6-b966bcc43d4a",
+      "id": "a5a14e98-cfed-4dca-aec8-fdc65d9fcd19",
       "name": "Sticky Note25"
     },
     {
       "parameters": {
         "content": "# Đổi Tên Gợi Nhớ Của Người Dùng\n`Đổi tên gợi nhớ của người dùng`\n\n`User Action → Đổi Tên Gợi Nhớ Của Người Dùng`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Parameters\n- **Alias Name (bắt buộc)**: Tên gợi nhớ mới\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        7168,
-        1984
+        7968,
+        2800
       ],
-      "id": "9f7b3f76-c980-4369-91c2-fc76dcfc51e1",
+      "id": "69bbaf31-8016-4e0a-a464-6c0d16da9b45",
       "name": "Sticky Note26"
     },
     {
@@ -1658,26 +1653,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        7680,
-        1984
+        8480,
+        2800
       ],
-      "id": "d8a6c7bf-57f0-4e55-ba75-df784f987505",
+      "id": "4a23381e-0d35-499d-ab29-a2e33f8b9d79",
       "name": "Sticky Note27"
     },
     {
       "parameters": {
         "content": "# Lấy QR Người Dùng\n`Lấy QR Người Dùng`\n\n`User Action → Lấy QR Người Dùng`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        8192,
-        1984
+        8992,
+        2800
       ],
-      "id": "203caa6a-f85b-4dbb-8ee2-ab7846ceaa0a",
+      "id": "ceef652c-0492-4cc2-89a1-8214b143dfa2",
       "name": "Sticky Note28"
     },
     {
@@ -1690,26 +1684,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        8704,
-        1984
+        9504,
+        2800
       ],
-      "id": "43a3c860-33b8-4ee9-82b9-f8f5c46ab083",
+      "id": "89b5867b-269c-41ac-a635-8427d342a502",
       "name": "Sticky Note29"
     },
     {
       "parameters": {
         "content": "# Chặn/Bỏ Chặn Xem Nhật Ký\n`Chặn/Bỏ Chặn Xem Nhật Ký`\n\n`User Action → Chặn/Bỏ Chặn Xem Nhật Ký`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Parameters\n- **Chặn Xem Nhật Ký**: Bật để chặn xem nhật ký, tắt để bỏ chặn\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        9216,
-        1984
+        10016,
+        2800
       ],
-      "id": "35a7ae13-aa38-4e99-bf5f-dbaabf28e2d7",
+      "id": "710daaf3-8162-494c-8002-1aeeb676d5e3",
       "name": "Sticky Note30"
     },
     {
@@ -1722,26 +1715,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        9728,
-        1984
+        10528,
+        2800
       ],
-      "id": "f93a274c-72f1-4c58-b699-f5d06c8b56e2",
+      "id": "0242a990-5940-4a0a-ad1e-67397423138b",
       "name": "Sticky Note31"
     },
     {
       "parameters": {
         "content": "# Lấy Trạng Thái Hoạt Động Của Người Dùng\n`Lấy Trạng Thái Hoạt Động Của Người Dùng`\n\n`User Action → Lấy Trạng Thái Hoạt Động Của Người Dùng`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- User ID (bắt buộc): ID của người dùng\n# Lưu ý\n- Bạn phải bật Hiển thị trạng thái truy cập của tài khoản.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        10240,
-        1984
+        11040,
+        2800
       ],
-      "id": "84434b0d-ad7e-4bbb-99ce-71832f64bf97",
+      "id": "916ef15e-6655-475d-bfd8-39736038646d",
       "name": "Sticky Note32"
     },
     {
@@ -1754,26 +1746,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        10752,
-        1984
+        11552,
+        2800
       ],
-      "id": "f91cbbbc-771e-49df-8f33-7274dfa56498",
+      "id": "f906a104-6c1f-40a7-ac6d-10762f25eeb0",
       "name": "Sticky Note33"
     },
     {
       "parameters": {
         "content": "# Tắt Hoặc Bật Thông Báo\n`Tắt Hoặc Bật Thông Báo`\n\n`User Action → Tắt Hoặc Bật Thông Báo`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Parameters\n- **Hành Động**: Chọn hành động tắt hoặc bật thông báo\n- **Thời Gian Tắt**: Thời gian tắt thông báo\n- **Số Phút (bắt buộc)**: Nhập số phút muốn tắt thông báo\n# Gợi ý\n- Kết hợp với `Schedule` để tự động kích hoạt mở tắt hàng ngày theo khung giờ.\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        11264,
-        1984
+        12064,
+        2800
       ],
-      "id": "5cd170f4-192c-4585-be92-8c831115b795",
+      "id": "722e1b09-9c09-4dba-8560-c32c627c232c",
       "name": "Sticky Note34"
     },
     {
@@ -1786,26 +1777,25 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        11776,
-        1984
+        12576,
+        2800
       ],
-      "id": "6bdacf51-388d-4833-b9e6-7e299fac291b",
+      "id": "068c25c6-b33e-4c65-a22e-11e946bdf9ac",
       "name": "Sticky Note35"
     },
     {
       "parameters": {
         "content": "# Xóa Tin Nhắn\n`Xóa Tin Nhắn (chỉ mình tôi hoặc mọi người nếu là admin)`\n\n`User Action → Xóa Tin Nhắn`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n# Message\n- **msgId (bắt buộc)**: Message ID\n\n- **cliMsgId (bắt buộc)**: Client message ID\n\n# Parameters\n- **Only Me**: Bật để xóa tin nhắn ở phía bạn. Tắt để xóa với mọi người (quyền admin)\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        12288,
-        1984
+        13088,
+        2800
       ],
-      "id": "57050b81-c62a-4f81-8b12-c4fb68109d26",
+      "id": "29e9b744-b5f6-4584-ba1d-e463cef1f55a",
       "name": "Sticky Note36"
     },
     {
@@ -1818,31 +1808,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        12800,
-        1984
+        13600,
+        2800
       ],
-      "id": "81d326d0-cf5f-43a0-97a5-df08c04c594e",
+      "id": "72388ccd-9514-4700-889c-e9346a72795f",
       "name": "Sticky Note37"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Chuyển Tiếp Tin Nhắn\n`Chuyển tiếp tin nhắn tới nhiều người dùng hoặc nhóm`\n`User Action → Chuyển Tiếp Tin Nhắn`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n# Target\n- **Danh sách ID Nhận (bắt buộc)**: Danh sách ID người dùng hoặc nhóm nhận tin nhắn, phân cách bằng dấu phẩy (giây - Time To Live)\n# Options\n- **TTL**: 0 = vĩnh viễn. Thời gian tồn tại của tin nhắn \n# Parameters\n- **Nội dung tin nhắn (bắt buộc)**: Nội dung tin nhắn cần chuyển tiếp \n- **Gợi ý**: Chức năng phù hợp với gửi hành loạt, giúp chống spam.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        13312,
-        1984
+        14112,
+        2800
       ],
-      "id": "59064f91-0791-4243-8d6c-02c54a507e66",
+      "id": "ce76ee51-0fed-4b78-8be1-e73442d8649a",
       "name": "Sticky Note38"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Tạo Mới\n`Nhắc Hẹn: Tạo Mới`\n\n`User Action → Nhắc Hẹn: Tạo Mới`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Parameters\n- **Nội Dung Nhắc Hẹn (bắt buộc)**: Nội dung của nhắc hẹn\n- **Thời Gian (bắt buộc)**: Thời gian nhắc hẹn\n- **Lặp Lại**: Chế độ lặp lại\n- **Emoji (biểu tượng cảm xúc)**: Emoji cho nhắc hẹn (tùy chọn)\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -1850,31 +1839,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        13824,
-        1984
+        14624,
+        2800
       ],
-      "id": "5495898a-93d9-483d-8d2e-c4b623bf89fb",
+      "id": "bd43937a-6164-4e62-9cb8-8d9b4b7d94b6",
       "name": "Sticky Note39"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Xóa\n`Xóa một nhắc hẹn đã tạo`\n\n`User Action → Nhắc Hẹn: Xóa`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Target\n- **Reminder ID (bắt buộc)**: ID của nhắn hẹn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        14336,
-        1984
+        15136,
+        2800
       ],
-      "id": "6392e7bf-639e-4736-b5d3-96c2f15ca757",
+      "id": "18d49add-8ef1-4818-8249-4bdfbd3416f3",
       "name": "Sticky Note40"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Chỉnh Sửa\n`Chỉnh sửa một nhắc hẹn đã tạo`\n\n`User Action → Nhắc Hẹn: Chỉnh Sửa`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Target\n- **Reminder ID (bắt buộc)**: ID của nhắc hẹn\n# Parameters\n- **Nội Dung Nhắc Hẹn (bắt buộc)**: Nội dung của nhắc hẹn\n- **Thời Gian (bắt buộc)**: Thời gian nhắc hẹn\n- **Lặp Lại**: Chế độ lặp lại\n- **Emoji (biểu tượng cảm xúc)**: Emoji cho nhắc hẹn (tùy chọn)\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -1882,31 +1870,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        14848,
-        1984
+        15648,
+        2800
       ],
-      "id": "d59ec6d2-2d02-4160-ad00-25528e7a2bdc",
+      "id": "395185ac-1cf8-47c9-ae94-a6cb0d0237d7",
       "name": "Sticky Note41"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Danh Sách\n`Lấy danh sách nhắc hẹn theo cuộc trò chuyện`\n\n`User Action → Nhắc Hẹn: Danh Sách`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Parameters\n- **Trang**: Trang cần lấy (mặc định: 1)\n- **Số lượng mỗi trang**: Số lượng nhắn hẹn mỗi trang (mặc định: 20)\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        15360,
-        1984
+        16160,
+        2800
       ],
-      "id": "60d4244b-b29c-456b-937a-9ec6564dd3a0",
+      "id": "562d61c8-0b8b-4d3f-804b-fa8a6237f479",
       "name": "Sticky Note42"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Danh Sách Phản Hồi\n`Lấy danh sách phản hồi của nhắc hẹn`\n\n`User Action → Nhắc Hẹn: Danh Sách Phản Hồi`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Reminder ID (bắt buộc)**: ID của nhắc hẹn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -1914,31 +1901,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        15872,
-        1984
+        16672,
+        2800
       ],
-      "id": "4f031876-5d57-4936-9585-a555fa63d2a0",
+      "id": "8efdf896-b36e-4abd-913b-db5ef8dbe0cf",
       "name": "Sticky Note43"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Nhắc Hẹn: Tài Khoản: Lấy Thông Tin\n`Lấy Tài Khoản: Lấy Thông Tin tài khoản đã đăng nhập`\n\n`User Action → Nhắc Hẹn: Tài Khoản: Lấy Thông Tin`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        16384,
-        1984
+        17184,
+        2800
       ],
-      "id": "0a32cd13-cd45-4ee5-bb84-79f4d4a70122",
+      "id": "0f9421dd-f54a-4ac9-b169-a982159065b3",
       "name": "Sticky Note44"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Lấy Ngữ Cảnh Hiện Tại\n`Lấy ngữ cảnh (context) của phiên làm việc hiện tại`\n\n`User Action → Tài Khoản: Lấy Ngữ Cảnh Hiện Tại`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -1946,31 +1932,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        16896,
-        1984
+        17696,
+        2800
       ],
-      "id": "58d2224c-9305-4db7-85dc-f30f5d75d60a",
+      "id": "67377503-b9dc-4dd4-a39a-fe00104168eb",
       "name": "Sticky Note45"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Lấy Tin Nhắn Đến Cũ\n`Lấy các tin nhắn cũ hơn trong một cuộc trò chuyện`\n`User Action → Tài Khoản: Lấy Tin Nhắn Đến Cũ`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác (người dùng hoặc nhóm)\n# Message\n- **Last Message ID**: Lấy các tin nhắn cũ hơn ID này, để trống để lấy tin nhắn như offline\n# Lưu ý\n- Chỉ hoạt động khi trigger tắt (ko online)\n- Dữ liệu trả về chỉ tương đối kể từ thời điểm online cuối\n- Chức năng này có thể không hoạt động như mong muốn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        17408,
-        1984
+        18208,
+        2800
       ],
-      "id": "403688eb-509d-4e62-a0eb-f9d4bd7a18ea",
+      "id": "ee667ba3-d175-4234-ac69-12300c576dbc",
       "name": "Sticky Note46"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Cập Nhật Avatar\n`Đổi ảnh đại diện của tài khoản hiện tại`\n\n`User Action → Tài Khoản: Cập Nhật Avatar`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Attachment\n- **URL Ảnh (bắt buộc)**: URL ảnh (nếu avatar cần ảnh hơn 240x240 rõ nét để tránh bị gỡ)\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -1978,31 +1963,30 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        17920,
-        1984
+        18720,
+        2800
       ],
-      "id": "f3bf7489-8981-4bd6-b889-be1442dd9642",
+      "id": "02095fa8-b48c-4c3f-929b-b6fb66620b74",
       "name": "Sticky Note47"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Xóa Avatar\n`Xóa avatar theo photoId (một hoặc nhiều)`\n\n`User Action → Tài Khoản: Xóa Avatar`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Photo IDs (bắt buộc)**: Danh sách photoId, phân tách bằng dấu phẩy\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
-        "width": 496,
-        "color": 3
+        "width": 496
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        18432,
-        1984
+        19232,
+        2800
       ],
-      "id": "8dd0a10d-8086-4ddf-af17-8f1555c60b31",
+      "id": "24f86eb3-b83d-4961-b1bc-4c1778d4ae4d",
       "name": "Sticky Note48"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Cập Nhật Thông Tin\n`Cập nhật tên, ngày sinh, giới tính của tài khoản`\n\n`User Action → Tài Khoản: Cập Nhật Thông Tin`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Name (bắt buộc)**: Tên hiển thị\n- **Date of Birth (bắt buộc)**: Ngày sinh (YYYY-MM-DD)\n- **Gender (bắt buộc)**: Giới tính\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
         "height": 832,
         "width": 496,
         "color": 3
@@ -2010,36 +1994,1609 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        18944,
-        1984
+        19744,
+        2800
       ],
-      "id": "9750ebb8-e2c5-4840-b55c-81851012b91b",
+      "id": "c7dd3e05-e439-4f6c-8939-4b5fea1f30cd",
       "name": "Sticky Note49"
     },
     {
       "parameters": {
-        "content": "# TÌM NGƯỜI DÙNG THEO USER ID\n`Tìm người dùng theo user ID`\n\n`User Action → Tìm người dùng theo user ID`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n\n# Target\n- **User ID (bắt buộc)**: ID của người dùng\n\n# Lưu ý\n- Zalo có hạn chế về số lượng hàng ngày\n\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "content": "# Tài Khoản: Cài Đặt Quyền Riêng Tư\n`Cập nhật các cài đặt quyền riêng tư (ngày sinh, trạng thái online, nguồn kết bạn...)`\n\n`User Action → Tài Khoản: Cài Đặt Quyền Riêng Tư`\n\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- Cài Đặt Quyền Riêng Tư\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: [Youtube](https://www.youtube.com/watch?v=QaZLVxSRlQ0&feature=youtu.be)",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        20256,
+        2800
+      ],
+      "id": "bd0a6867-3851-45e1-ae5f-6073d0ff42e1",
+      "name": "Sticky Note50"
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getAllGroups"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3552,
+        4512
+      ],
+      "id": "b303725e-e6ab-4de7-ade7-e99dfceb0585",
+      "name": "Lấy Tất Cả Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getGroupInfo"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4064,
+        4512
+      ],
+      "id": "8020f11a-e844-4b9b-8402-0cf907220773",
+      "name": "Lấy Thông Tin Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getGroupMembers"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4576,
+        4512
+      ],
+      "id": "dd48b076-7a6b-4c82-a980-74f216619616",
+      "name": "Lấy Danh Sách Thành Viên",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        5088,
+        4512
+      ],
+      "id": "0a05fbe7-57aa-4332-abcd-2f9dabc39a2c",
+      "name": "Tạo Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "addGroupDeputy"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        5616,
+        4512
+      ],
+      "id": "1895d6fd-3686-460b-bd32-2b8dc6cfa81e",
+      "name": "Thêm / Xoá Phó Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "changeGroupOwner"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        6112,
+        4512
+      ],
+      "id": "dcc45c5f-2f67-4906-b162-4f314fe553d6",
+      "name": "Chuyển Quyền Chủ Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "addUserToGroup"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        6736,
+        4512
+      ],
+      "id": "aad91837-e6d5-4339-a675-0cec1cba293f",
+      "name": "Thêm Thành Viên Vào Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "inviteUserToGroups"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        7152,
+        4512
+      ],
+      "id": "d855d0b3-e7fb-4aa1-bbf7-e2a6f4006185",
+      "name": "Mời Người Dùng Vào Nhiều Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getPendingGroupMembers"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        7648,
+        4512
+      ],
+      "id": "548739b6-6163-4d7d-a51f-94172b3b9968",
+      "name": "Lấy Danh Sách Chờ Duyệt",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "reviewPendingMemberRequest"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        8160,
+        4512
+      ],
+      "id": "5e67176d-062e-44e2-977b-f9a47077135a",
+      "name": "Duyệt / Từ Chối Thành Viên Chờ",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "blockGroupMember"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        8688,
+        4512
+      ],
+      "id": "b423c3a0-26e1-4e0d-b509-1d75d0d24d7a",
+      "name": "Chặn / Bỏ Chặn Thành Viên",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "changeGroupName"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        9184,
+        4512
+      ],
+      "id": "c2412a27-f770-40ec-9e36-88368cb0b7f7",
+      "name": "Cập Nhật Tên Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "changeGroupAvatar"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        9696,
+        4512
+      ],
+      "id": "4a718fa8-34b0-4c71-852d-a7683e0112cd",
+      "name": "Cập Nhật Avatar Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "updateGroupSettings",
+        "settings": {}
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        10224,
+        4512
+      ],
+      "id": "3a7c3b0f-c880-43b9-94c4-40c45435e5aa",
+      "name": "Cập Nhật Cài Đặt Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "removeUserFromGroup"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        10720,
+        4512
+      ],
+      "id": "dd136181-f318-44c1-94d4-8edb9b7dfa35",
+      "name": "Xóa Thành Viên Khỏi Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "leaveGroup"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        11248,
+        4512
+      ],
+      "id": "361c717c-1a3b-41d2-a0ef-bee35d78ef95",
+      "name": "Rời Khỏi Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "disperseGroup"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        11744,
+        4512
+      ],
+      "id": "38095d57-4c4f-4619-88a4-1e4688daac0d",
+      "name": "Giải Tán Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "createNote"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        12256,
+        4512
+      ],
+      "id": "2d3a4bd7-2a8d-409d-ad1e-6c25a1cb2581",
+      "name": "Tạo Ghi Chú Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "editNote"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        12768,
+        4512
+      ],
+      "id": "7551f892-3ed6-45e2-9ae0-9909d193c305",
+      "name": "Sửa Ghi Chú Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getGroupLinkDetail"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        13296,
+        4512
+      ],
+      "id": "16f9d624-414d-4d5f-be34-96a613817dbc",
+      "name": "Lấy Link Mời Vào Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "enableGroupLink"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        13792,
+        4512
+      ],
+      "id": "a0a8715c-7f0c-4dbd-b893-6e7d71a794b8",
+      "name": "Bật Link Mời Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "disableGroupLink"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        14304,
+        4512
+      ],
+      "id": "1cb2468a-b66c-46a9-b899-9908f40db78e",
+      "name": "Tắt Link Mời Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "joinGroupLink"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        14816,
+        4512
+      ],
+      "id": "20e15eed-8e88-48f7-8078-eac0471be04f",
+      "name": "Tham Gia Bằng Link Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "zaloGroup",
+        "operation": "getGroupLinkInfo"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        15312,
+        4512
+      ],
+      "id": "54890e65-9e11-452b-a5de-835f8baa826e",
+      "name": "Lấy Thông Tin Từ Link Nhóm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Lấy Tất Cả Nhóm\n`Lấy danh sách tất cả các nhóm`\n`Group Action → Lấy Tất Cả Nhóm`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
         "height": 832,
         "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3360,
+        3840
+      ],
+      "id": "b0f4492f-3937-4b06-9afd-a6b9bb3ce313",
+      "name": "Sticky Note51"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Lấy Thông Tin Nhóm\n`Lấy thông tin của một nhóm`\n`Group Action → Lấy Thông Tin Nhóm`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3872,
+        3840
+      ],
+      "id": "ff6a9d56-a926-4213-b1d7-3d0a372c65aa",
+      "name": "Sticky Note52"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Lấy Danh Sách Thành Viên\n`Lấy danh sách thành viên của nhóm`\n`Group Action → Lấy Danh sách Thành Viên`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Lưu ý\n- Có thể lấy ở nhóm do người khác quản lý.\n- Nhóm cộng đồng cũng có thể lấy.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4384,
+        3840
+      ],
+      "id": "b67a906c-b5a8-446a-b67a-f3262cdfadfd",
+      "name": "Sticky Note53"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Tạo Nhóm\n`Tạo một nhóm mới`\n`Group Action → Tạo Nhóm`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Danh sách User ID (bắt buộc)**: Danh sách userId  \n  _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n# Parameters\n- **Tên Nhóm (bắt buộc)**: Tên của nhóm mới\n# Lưu ý\n- Để mời người dùng, bạn phải là bạn bè hoặc chờ sự đồng ý từ phía họ.\n- Không thể mời người đã bật hạn chế mời vào nhóm.\n- Zalo có hạn chế về số lượng tạo / mời nhóm hằng ngày (khoảng ~10).\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4896,
+        3840
+      ],
+      "id": "d24dd7c4-a60a-4526-989b-dac4b1559ea3",
+      "name": "Sticky Note54"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Thêm / Xoá Phó Nhóm \n`Thêm phó nhóm cho một nhóm`\n`Group Action → Thêm / Xoá Phó Nhóm`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Danh sách User ID (bắt buộc)**: Danh sách userId _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n# Parameters\n- **Xoá Quyền Phó Nhóm (bắt buộc)**: Bật để xoá quyền phó nhóm\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5408,
+        3840
+      ],
+      "id": "4dbaabd9-096e-4971-b4cb-cd4be0f1dcf1",
+      "name": "Sticky Note55"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Chuyển Quyền Chủ Nhóm\n`Đổi chủ sở hữu của một nhóm`\n`Group Action → Chuyển Quyền Chủ Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **User ID (bắt buộc)**: ID của người dùng\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5920,
+        3840
+      ],
+      "id": "2b5805e7-df7a-4628-9e31-f123106ead14",
+      "name": "Sticky Note56"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Thêm Thành Viên Vào Nhóm\n`Thêm thành viên bằng userId hoặc phone`\n`Group Action → Thêm Thành Viên Vào Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Danh sách User ID**: Danh sách userId _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n# Parameters\n- **Số Điện Thoại Người Dùng**: Có thể để trống\n# Lưu ý\n- Để mời người dùng, bạn phải là bạn bè hoặc chờ sự đồng ý từ phía họ.\n- Không thể mời người đã bật hạn chế mời vào nhóm.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6432,
+        3840
+      ],
+      "id": "6a367a40-7df2-46c0-81cc-2138f816e12e",
+      "name": "Sticky Note57"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Mời Người Dùng Vào Nhiều Nhóm\n`Mời một người dùng vào một hoặc nhiều nhóm`\n`Group Action → Mời Người Dùng Vào Nhiều Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group IDs (bắt buộc)**: ID nhóm / threadID _(phân cách bằng dấu phẩy)_\n# User\n- **User ID (bắt buộc)**: ID của người dùng cần mời\n# Lưu ý\n- Có thể cần người dùng chấp nhận lời mời.\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6944,
+        3840
+      ],
+      "id": "e86cdd06-09ab-4bd4-8669-81b3f857044e",
+      "name": "Sticky Note58"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Lấy Danh sách Chờ Duyệt\n`Lấy danh sách thành viên đang chờ duyệt vào nhóm`\n`Group Action → Lấy Danh sách Chờ Duyệt`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        7456,
+        3840
+      ],
+      "id": "0534be09-1b75-41ae-ae26-b8de65ebf3fa",
+      "name": "Sticky Note59"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Duyệt / Từ Chối Thành Viên Chờ\n`Duyệt hoặc từ chối thành viên vào nhóm`\n`Group Action → Duyệt / Từ Chối Thành Viên Chờ`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Danh sách User ID (bắt buộc)**: Danh sách userId _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n# Parameters\n- **Hành Động**: Duyệt hoặc từ chối yêu cầu tham gia\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        7968,
+        3840
+      ],
+      "id": "b3eaff67-3a85-4570-ad2d-3e397bf6851c",
+      "name": "Sticky Note60"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Chặn / Bỏ Chặn Thành Viên\n`Chặn hoặc bỏ chặn thành viên trong nhóm`\n`Group Action → Chặn / Bỏ Chặn Thành Viên`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Danh sách User ID (bắt buộc)**: Danh sách userId _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n# Parameters\n- **Bỏ Chặn Thành Viên (bắt buộc)**: Bật để bỏ chặn thành viên này khỏi nhóm _(chặn sẽ kick người đó khỏi nhóm)_\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        8480,
+        3840
+      ],
+      "id": "2796f033-ee78-4efd-bd19-ddda1e979a62",
+      "name": "Sticky Note61"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Cập Nhật Tên Nhóm\n`Đổi tên của nhóm`\n`Group Action → Cập Nhật Tên Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Parameters\n- **Tên Mới (bắt buộc)**: Tên mới của nhóm\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        8992,
+        3840
+      ],
+      "id": "4d97315b-34c2-4bb2-9df7-f7957fbc0e01",
+      "name": "Sticky Note62"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Cập Nhật Avatar Nhóm\n`Đổi avatar của nhóm`\n`Group Action → Cập Nhật Avatar Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Attachment\n- **URL Ảnh (bắt buộc)**: URL của ảnh đại diện mới\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        9504,
+        3840
+      ],
+      "id": "bc777d16-088b-4d93-8ceb-f04ec303c83d",
+      "name": "Sticky Note63"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Cập Nhật Cài Đặt Nhóm\n`Cập nhật các cài đặt quyền hạn trong nhóm`\n`Group Action → Cập Nhật Cài Đặt Nhóm`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Parameters\n- **Cài Đặt**: Các tuỳ chọn cài đặt quyền hạn trong nhóm\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        10016,
+        3840
+      ],
+      "id": "506b33b4-f206-4e77-a2ba-1240e597b3e6",
+      "name": "Sticky Note64"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Xóa Thành Viên Khỏi Nhóm\n`Xóa thành viên khỏi nhóm`\n`Group Action → Xóa Thành Viên Khỏi Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Danh sách User ID (bắt buộc)**: Danh sách userId _(phân cách bằng dấu phẩy: `id1,id2,id3`)_\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        10528,
+        3840
+      ],
+      "id": "b55a2b2e-5402-4a90-bbd7-50e2c4d51cfa",
+      "name": "Sticky Note65"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Rời Khỏi Nhóm\n`Rời khỏi một nhóm`\n`Group Action → Rời Khỏi Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Parameters\n- **Rời Nhóm Trong Im Lặng**: Nếu được bật, sẽ không có thông báo trong nhóm về việc bạn rời đi\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        11040,
+        3840
+      ],
+      "id": "28e0fbd8-6097-4ef9-89f2-3e2cd099abee",
+      "name": "Sticky Note66"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Giải Tán Nhóm\n`Giải tán một nhóm (quyền trưởng nhóm)`\n`Group Action → Giải Tán Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        11552,
+        3840
+      ],
+      "id": "7503e1de-a994-44e5-ad9f-668541b008e8",
+      "name": "Sticky Note67"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Ghi Chú Nhóm – Tạo Mới\n`Tạo ghi chú trong nhóm`\n`Group Action → Ghi Chú Nhóm: Tạo Mới`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n# Parameters\n- **Nội Dung Ghi Chú (bắt buộc)**: Nội dung của ghi chú\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        12064,
+        3840
+      ],
+      "id": "43c4a597-8ad9-4c3d-8d45-b48223226a65",
+      "name": "Sticky Note68"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Ghi Chú Nhóm – Chỉnh Sửa\n`Sửa ghi chú trong nhóm`\n`Group Action → Ghi Chú Nhóm: Chỉnh Sửa`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID  \n- **Topic ID (bắt buộc)**: ID của ghi chú cần sửa\n# Parameters\n- **Nội Dung Ghi Chú (bắt buộc)**: Nội dung của ghi chú\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        12576,
+        3840
+      ],
+      "id": "e72a8a94-9296-4bc0-a2ab-6b298f0ea393",
+      "name": "Sticky Note69"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Link – Lấy Link Của Nhóm\n`Lấy link tham gia nhóm`\n`Group Action → Link: Lấy Link Của Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        13088,
+        3840
+      ],
+      "id": "b040d120-225a-4a77-b545-fd62149599da",
+      "name": "Sticky Note70"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Link – Bật Link Mời Nhóm\n`Bật link mời vào nhóm`\n`Group Action → Link: Bật Link Mời Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        13600,
+        3840
+      ],
+      "id": "cfd0bbef-1558-43ad-bf81-f454af8e9d44",
+      "name": "Sticky Note71"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Link – Tắt Link Mời Nhóm\n`Tắt link mời vào nhóm`\n`Group Action → Link: Tắt Link Mời Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Group ID (bắt buộc)**: ID nhóm / threadID\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        14112,
+        3840
+      ],
+      "id": "1d67b1f6-3872-47d1-abdd-6a3aec1bc871",
+      "name": "Sticky Note72"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Link – Tham Gia Nhóm\n`Tham gia một nhóm bằng link mời`\n`Group Action → Link: Tham Gia Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Link Mời Nhóm (bắt buộc)**: Link tham gia nhóm _(ví dụ: https://zalo.me/g/xxxxxx)_\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 832,
+        "width": 496,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        14624,
+        3840
+      ],
+      "id": "7b8623ff-29ab-4543-b2f5-0fac52687729",
+      "name": "Sticky Note73"
+    },
+    {
+      "parameters": {
+        "content": "# Nhóm: Link – Lấy Thông Tin Nhóm\n`Lấy thông tin của một nhóm từ link mời`\n`Group Action → Link: Lấy Thông Tin Nhóm`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Link Mời Nhóm (bắt buộc)**: Link tham gia nhóm _(ví dụ: https://zalo.me/g/xxxxxx)_\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube",
+        "height": 832,
+        "width": 496
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        15136,
+        3840
+      ],
+      "id": "d282bce5-ab07-45b0-a067-6f3564b0abbb",
+      "name": "Sticky Note74"
+    },
+    {
+      "parameters": {
+        "resource": "sticker",
+        "operation": "getStickers",
+        "name": "hello"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3520,
+        5296
+      ],
+      "id": "26f947ea-c3ab-48b6-b9c1-d44a1ed70c30",
+      "name": "Sticker: Lấy Danh Sách",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "sticker",
+        "operation": "getStickerDetail",
+        "stickerId": "99407"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3936,
+        5296
+      ],
+      "id": "96cdf663-633b-4bb8-bdce-b17417164c68",
+      "name": "Sticker: Lấy Chi Tiết",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "sticker",
+        "query": "hello"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4336,
+        5296
+      ],
+      "id": "a1e21322-b513-4ebd-bc1d-984ddf7b99ab",
+      "name": "Sticker: Tìm Kiếm Theo Từ Khoá",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Lấy Danh Sách Sticker\n`Lấy danh sách sticker`\n`Sticker → Lấy Danh sách Sticker`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Tên Sticker (bắt buộc)**: Tên hoặc từ khóa để lấy sticker _(để trống để lấy tất cả)_\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 656,
+        "width": 400,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3360,
+        4800
+      ],
+      "id": "e9af3099-ce27-4edd-a5bf-044e0bd74cef",
+      "name": "Sticky Note75"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Lấy Chi Tiết Sticker\n`Lấy thông tin chi tiết của sticker`\n`Sticker → Lấy Chi Tiết Sticker`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Sticker ID (bắt buộc)**: ID của sticker cần lấy thông tin chi tiết hoặc gửi\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 656,
+        "width": 400,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3776,
+        4800
+      ],
+      "id": "82a7f360-3838-4444-bc5a-45862cec2091",
+      "name": "Sticky Note76"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Tìm Kiếm Sticker Theo Từ Khoá\n`Tìm kiếm sticker theo từ khoá`\n`Sticker → Tìm Kiếm Sticker Theo Từ Khoá`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Từ Khóa Tìm Kiếm (bắt buộc)**: Từ khóa để tìm kiếm sticker\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 656,
+        "width": 400,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4192,
+        4800
+      ],
+      "id": "7eb8a407-ebab-4aef-8408-5e3a6e5563c0",
+      "name": "Sticky Note77"
+    },
+    {
+      "parameters": {
+        "resource": "poll",
+        "pollOptionsCollection": {
+          "options": [
+            {},
+            {}
+          ]
+        }
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3520,
+        6224
+      ],
+      "id": "3855ccb1-b8d3-4a0e-a56f-f4f6cfb1d617",
+      "name": "Poll: Tạo bình chọn",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "poll",
+        "operation": "getPoll",
+        "poll_id": 0
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3920,
+        6224
+      ],
+      "id": "7af0164a-9050-4bcf-a6f2-7013291bae12",
+      "name": "Poll: Lấy thông tin bình chọn",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "poll",
+        "operation": "lockPoll",
+        "poll_id": 0
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4320,
+        6224
+      ],
+      "id": "477100cb-fcb1-4c11-b9d9-1b0eddfd2175",
+      "name": "Poll: Khóa bình chọn",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "# Poll: Tạo Bình Chọn\n`Tạo một bình chọn mới`\n`Poll → Tạo bình chọn`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **ID Nhóm (bắt buộc)**: ID của nhóm để tạo poll _(chỉ hoạt động với nhóm)_\n# Parameters\n- **Chủ đề bình chọn (bắt buộc)**: Đặt câu hỏi bình chọn  \n- **Các lựa chọn**: Nhập các lựa chọn cho bình chọn _(mỗi lựa chọn phân tách bằng dấu phẩy)_  \n- **Thời hạn bình chọn**: Thời hạn bình chọn _(để trống nếu không có thời hạn)_  \n- **Chọn nhiều phương án (bắt buộc)**: Cho phép người tham gia bình chọn nhiều phương án  \n- **Ẩn người bình chọn (bắt buộc)**: Người tham gia không thể thấy người khác bình chọn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 864,
+        "width": 400,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3360,
+        5520
+      ],
+      "id": "7a481b82-f350-474e-bcd2-dfd4861a4d16",
+      "name": "Sticky Note78"
+    },
+    {
+      "parameters": {
+        "content": "# Poll: Lấy Thông Tin Bình Chọn\n`Lấy thông tin bình chọn`\n`Poll → Lấy thông tin bình chọn`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **ID Bình Chọn (bắt buộc)**: ID của bình chọn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 864,
+        "width": 400,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3776,
+        5520
+      ],
+      "id": "d95923a2-aaf3-4bcc-89bc-60d448c29f06",
+      "name": "Sticky Note79"
+    },
+    {
+      "parameters": {
+        "content": "# Poll: Khóa Bình Chọn\n`Khóa bình chọn`\n`Poll → Khóa bình chọn`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **ID Bình Chọn (bắt buộc)**: ID của bình chọn\n## Hướng dẫn\n1. Chọn đúng resource và operation.\n2. Nhập các trường cần thiết theo mô tả.\n3. Video hướng dẫn đầy đủ: Youtube\n",
+        "height": 864,
+        "width": 400,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4192,
+        5520
+      ],
+      "id": "6654a2b8-3b6b-4eb3-b152-430ebe2ce4f7",
+      "name": "Sticky Note80"
+    },
+    {
+      "parameters": {
+        "resource": "tag"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3472,
+        7008
+      ],
+      "id": "2fc24df4-7549-45ea-b439-ee1c70763aa1",
+      "name": "Tag: List",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3504,
+        7888
+      ],
+      "id": "7dc70b68-c6d2-4c16-aed6-5d9931be89e5",
+      "name": "Catalog: Lấy danh sách",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "tag",
+        "operation": "create"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3888,
+        7008
+      ],
+      "id": "ae78bb00-bfcc-457c-8cdf-091b7daaf574",
+      "name": "Tag: Create",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "tag",
+        "operation": "update"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4272,
+        7008
+      ],
+      "id": "196db89f-dd1e-4c8e-9ad0-c8bdbb813cba",
+      "name": "Tag: Update",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "tag",
+        "operation": "addTag"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4640,
+        7008
+      ],
+      "id": "428ae4a4-ead7-4190-a62f-d9bb09514bfb",
+      "name": "Tag: Add",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "tag",
+        "operation": "removeTag"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        5024,
+        7008
+      ],
+      "id": "35f81cbb-9909-4665-a912-710a6a14c93e",
+      "name": "Tag: Remove",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "createCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        3952,
+        7888
+      ],
+      "id": "2fdccd1d-1aae-4ae4-8ba0-6172c1b088b4",
+      "name": "Catalog: Tạo mới",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "updateCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4384,
+        7888
+      ],
+      "id": "7a688dff-87c5-4ea0-bd1a-5b59c8d799f3",
+      "name": "Catalog: Cập nhật tên",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "deleteCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        4848,
+        7888
+      ],
+      "id": "ed09497c-7cc1-4768-af80-0da1fb8f1fb2",
+      "name": "Catalog: Xóa",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "getProductCatalogList"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        5296,
+        7888
+      ],
+      "id": "64b4a36f-a3eb-48b5-b38e-9e282d665cdc",
+      "name": "Product: Lấy danh sách",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "createProductCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        5744,
+        7888
+      ],
+      "id": "c1ee6d9c-dfec-4ade-a1d8-273449e8bdf6",
+      "name": "Product: Tạo Sản Phẩm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "updateProductCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        6192,
+        7888
+      ],
+      "id": "64d773e4-a72a-4f00-b33d-2c4fbf95fec4",
+      "name": "Product: Cập Nhật Sản Phẩm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "deleteProductCatalog"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        6656,
+        7888
+      ],
+      "id": "0c98dbdf-e9c9-4dc7-b5e5-bc88d126e945",
+      "name": "Product: Xóa sản phẩm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "catalog",
+        "operation": "uploadProductPhoto"
+      },
+      "type": "n8n-nodes-ultimate.zalo",
+      "typeVersion": 1,
+      "position": [
+        7104,
+        7888
+      ],
+      "id": "de6de0b9-f616-4811-bcbb-481f9f001a52",
+      "name": "Product: Upload ảnh sản phẩm",
+      "credentials": {
+        "zaloApi": {
+          "id": "EifMjjpKOlC2UWOh",
+          "name": "036726xx _ Dũng _ 04:13 09/02"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "# Tag: Danh Sách Thẻ\n`Liệt kê tất cả các thẻ`\n`Tag → Danh sách Thẻ`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n",
+        "height": 704,
+        "width": 368,
         "color": 3
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        19456,
-        1984
+        3360,
+        6448
       ],
-      "id": "41229909-354b-4309-95f7-4a765fb06688",
-      "name": "Sticky Note50"
+      "id": "85d2c5af-eb7d-485a-aa38-33aa2661b6e1",
+      "name": "Sticky Note81"
+    },
+    {
+      "parameters": {
+        "content": "# Tag: Tạo Thẻ Mới\n`Tạo một thẻ mới`\n`Tag → Tạo Thẻ Mới`\n# Credentials account \n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Tên Thẻ (bắt buộc)**: Tên của thẻ mới  \n- **Màu Sắc**: Màu sắc của thẻ _(hex color)_  \n- **Emoji**: Emoji cho thẻ\n",
+        "height": 704,
+        "width": 368,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3744,
+        6448
+      ],
+      "id": "853b87e1-b832-470d-9895-dea60778f7c4",
+      "name": "Sticky Note82"
+    },
+    {
+      "parameters": {
+        "content": "# Tag: Cập Nhật Thẻ\n`Cập nhật thông tin thẻ`\n`Tag → Cập Nhật Thẻ`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **ID Thẻ (bắt buộc)**: ID của thẻ cần thao tác\n# Parameters\n- **Tên Thẻ (bắt buộc)**: Tên của thẻ mới  \n- **Màu Sắc**: Màu sắc của thẻ _(hex color)_  \n- **Emoji**: Emoji cho thẻ\n",
+        "height": 704,
+        "width": 368,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4128,
+        6448
+      ],
+      "id": "ff53d5b0-03db-4590-af8f-045a9cb6573a",
+      "name": "Sticky Note83"
+    },
+    {
+      "parameters": {
+        "content": "# Tag: Gắn Thẻ\n`Gắn thẻ cho người dùng hoặc nhóm`\n`Tag → Gắn Thẻ`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác _(người dùng hoặc nhóm)_  \n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Target\n- **ID Thẻ (bắt buộc)**: ID của thẻ cần thao tác\n",
+        "height": 704,
+        "width": 368,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4512,
+        6448
+      ],
+      "id": "ffdfd381-d8ff-4373-ac05-2b28ce9ee077",
+      "name": "Sticky Note84"
+    },
+    {
+      "parameters": {
+        "content": "# Tag: Bỏ Thẻ\n`Bỏ thẻ khỏi người dùng hoặc nhóm`\n`Tag → Bỏ Thẻ`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Conversation\n- **Type**: Chọn loại cuộc trò chuyện cần tương tác _(người dùng hoặc nhóm)_  \n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm cần thao tác\n# Target\n- **ID Thẻ (bắt buộc)**: ID của thẻ cần thao tác\n# Parameters\n- **Gỡ Khỏi Tất Cả Thẻ**: Bật để gỡ người dùng/nhóm này khỏi mọi thẻ đang có\n",
+        "height": 704,
+        "width": 368,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4896,
+        6448
+      ],
+      "id": "62464f83-116b-454a-ae56-d770eacf8ca8",
+      "name": "Sticky Note85"
+    },
+    {
+      "parameters": {
+        "content": "# Catalog: Lấy Danh sách\n`Lấy danh sách catalog`\n`Catalog / Product (zBusiness) → Catalog: Lấy Danh sách`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog Last Product ID**: lastProductId _(nếu có)_\n# Options\n- **Catalog Limit**: Số lượng catalog muốn lấy\n# Parameters\n- **Catalog Page**: Trang catalog _(bắt đầu từ 0)_\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3344,
+        7216
+      ],
+      "id": "3cb2da30-5f61-4340-adcd-e6bc85543d20",
+      "name": "Sticky Note86"
+    },
+    {
+      "parameters": {
+        "content": "# Catalog: Tạo Mới\n`Tạo catalog mới`\n`Catalog / Product (zBusiness) → Catalog: Tạo Mới`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Parameters\n- **Catalog Name (bắt buộc)**: Tên catalog\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3792,
+        7216
+      ],
+      "id": "4d1a89bd-b711-463d-9afb-2d4a8bdf9847",
+      "name": "Sticky Note87"
+    },
+    {
+      "parameters": {
+        "content": "# Catalog: Cập Nhật\n`Cập nhật tên catalog`\n`Catalog / Product (zBusiness) → Catalog: Cập Nhật`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog\n# Parameters\n- **Catalog Name (bắt buộc)**: Tên catalog\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4240,
+        7216
+      ],
+      "id": "b28a2840-97b8-40d1-a6e7-8c79f827565a",
+      "name": "Sticky Note88"
+    },
+    {
+      "parameters": {
+        "content": "# Catalog: Xóa\n`Xóa catalog`\n`Catalog / Product (zBusiness) → Catalog: Xóa`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4688,
+        7216
+      ],
+      "id": "c2dfa2ae-0ecb-48a3-a4c9-b74bf5e12468",
+      "name": "Sticky Note89"
+    },
+    {
+      "parameters": {
+        "content": "# Product: Lấy Danh sách\n`Lấy danh sách sản phẩm trong catalog`\n`Catalog / Product (zBusiness) → Product: Lấy Danh sách`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog  \n- **Product List Last Product ID**: lastProductId _(nếu có)_\n# Options\n- **Product List Limit**: Số lượng sản phẩm muốn lấy\n# Parameters\n- **Product List Page**: Trang sản phẩm _(bắt đầu từ 0)_  \n- **Product List Version Catalog**: versionCatalog _(nếu có)_\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5136,
+        7216
+      ],
+      "id": "71cc6cb1-99a2-495e-9378-124bd3dbacf2",
+      "name": "Sticky Note90"
+    },
+    {
+      "parameters": {
+        "content": "# Product: Tạo Mới\n`Tạo sản phẩm mới trong catalog`\n`Catalog / Product (zBusiness) → Product: Tạo Mới`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog\n# Attachment\n- **Product Photo URLs**: Danh sách URL ảnh, phân tách bằng dấu phẩy _(tối đa 5)_\n# Parameters\n- **Product Name (bắt buộc)**: Tên sản phẩm  \n- **Product Price (bắt buộc)**: Giá sản phẩm _(string)_  \n- **Product Description (bắt buộc)**: Mô tả sản phẩm\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5584,
+        7216
+      ],
+      "id": "893263bb-f2a0-4b91-9820-9a15807fad10",
+      "name": "Sticky Note92"
+    },
+    {
+      "parameters": {
+        "content": "# Product: Xóa\n`Xóa một hoặc nhiều sản phẩm`\n`Catalog / Product (zBusiness) → Product: Xóa`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog  \n- **Product IDs (bắt buộc)**: Danh sách `productId`, phân tách bằng dấu phẩy\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6480,
+        7216
+      ],
+      "id": "98511be4-8912-40fe-8c4f-4b1581edecee",
+      "name": "Sticky Note93"
+    },
+    {
+      "parameters": {
+        "content": "# Product: Upload Ảnh\n`Upload ảnh sản phẩm để lấy URL`\n`Catalog / Product (zBusiness) → Product: Upload Ảnh`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Conversation\n- **Product Photo Source Type**: Nguồn ảnh sản phẩm\n# Attachment\n- **Product Photo File Path**: Đường dẫn file ảnh  \n- **Product Photo File URL**: URL ảnh  \n- **Product Photo Binary Property**: Tên binary property  \n- **Product Photo File Name**: Tên file ảnh _(tuỳ chọn)_\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6928,
+        7216
+      ],
+      "id": "c7270d54-da3d-43ba-84d0-68f69b34020b",
+      "name": "Sticky Note94"
+    },
+    {
+      "parameters": {
+        "content": "# Product: Cập Nhật\n`Cập nhật sản phẩm trong catalog`\n`Catalog / Product (zBusiness) → Product: Cập Nhật`\n# Credentials account\n- **Zalo Credentials hoặc Select a custom credentials ID**: dùng credential hoặc session đã lưu để đăng nhập Zalo\n# Target\n- **Catalog ID (bắt buộc)**: ID của catalog  \n- **Product ID (bắt buộc)**: ID sản phẩm\n# Attachment\n- **Product Photo URLs**: Danh sách URL ảnh, phân tách bằng dấu phẩy _(tối đa 5)_\n# Options\n- **Product Create Time (bắt buộc)**: `createTime` của sản phẩm\n# Parameters\n- **Product Name (bắt buộc)**: Tên sản phẩm  \n- **Product Price (bắt buộc)**: Giá sản phẩm _(string)_  \n- **Product Description (bắt buộc)**: Mô tả sản phẩm\n",
+        "height": 832,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6032,
+        7216
+      ],
+      "id": "e0fe6740-3857-4f17-bff7-baf2f2c38895",
+      "name": "Sticky Note95"
     }
   ],
   "pinData": {},
   "connections": {
-    "User Messages": {
-      "main": [
-        []
-      ]
-    },
     "Send Message": {
       "main": [
         [
@@ -2501,17 +4058,396 @@
           }
         ]
       ]
+    },
+    "Lấy Tất Cả Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Lấy Thông Tin Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy Thông Tin Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Lấy Danh Sách Thành Viên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy Danh Sách Thành Viên": {
+      "main": [
+        [
+          {
+            "node": "Tạo Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Thêm / Xoá Phó Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thêm / Xoá Phó Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Chuyển Quyền Chủ Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chuyển Quyền Chủ Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Thêm Thành Viên Vào Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thêm Thành Viên Vào Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Mời Người Dùng Vào Nhiều Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mời Người Dùng Vào Nhiều Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Lấy Danh Sách Chờ Duyệt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy Danh Sách Chờ Duyệt": {
+      "main": [
+        [
+          {
+            "node": "Duyệt / Từ Chối Thành Viên Chờ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Duyệt / Từ Chối Thành Viên Chờ": {
+      "main": [
+        [
+          {
+            "node": "Chặn / Bỏ Chặn Thành Viên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chặn / Bỏ Chặn Thành Viên": {
+      "main": [
+        [
+          {
+            "node": "Cập Nhật Tên Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cập Nhật Tên Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Cập Nhật Avatar Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cập Nhật Avatar Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Cập Nhật Cài Đặt Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cập Nhật Cài Đặt Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Xóa Thành Viên Khỏi Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Xóa Thành Viên Khỏi Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Rời Khỏi Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rời Khỏi Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Giải Tán Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Giải Tán Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Tạo Ghi Chú Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo Ghi Chú Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Sửa Ghi Chú Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sửa Ghi Chú Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Lấy Link Mời Vào Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy Link Mời Vào Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Bật Link Mời Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bật Link Mời Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Tắt Link Mời Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tắt Link Mời Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Tham Gia Bằng Link Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tham Gia Bằng Link Nhóm": {
+      "main": [
+        [
+          {
+            "node": "Lấy Thông Tin Từ Link Nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sticker: Lấy Danh Sách": {
+      "main": [
+        [
+          {
+            "node": "Sticker: Lấy Chi Tiết",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sticker: Lấy Chi Tiết": {
+      "main": [
+        [
+          {
+            "node": "Sticker: Tìm Kiếm Theo Từ Khoá",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Poll: Tạo bình chọn": {
+      "main": [
+        [
+          {
+            "node": "Poll: Lấy thông tin bình chọn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Poll: Lấy thông tin bình chọn": {
+      "main": [
+        [
+          {
+            "node": "Poll: Khóa bình chọn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Catalog: Lấy danh sách": {
+      "main": [
+        [
+          {
+            "node": "Catalog: Tạo mới",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Catalog: Tạo mới": {
+      "main": [
+        [
+          {
+            "node": "Catalog: Cập nhật tên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Catalog: Cập nhật tên": {
+      "main": [
+        [
+          {
+            "node": "Catalog: Xóa",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Catalog: Xóa": {
+      "main": [
+        [
+          {
+            "node": "Product: Lấy danh sách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product: Lấy danh sách": {
+      "main": [
+        [
+          {
+            "node": "Product: Tạo Sản Phẩm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product: Cập Nhật Sản Phẩm": {
+      "main": [
+        []
+      ]
+    },
+    "Product: Tạo Sản Phẩm": {
+      "main": [
+        [
+          {
+            "node": "Product: Xóa sản phẩm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product: Xóa sản phẩm": {
+      "main": [
+        [
+          {
+            "node": "Product: Upload ảnh sản phẩm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
   "settings": {
     "executionOrder": "v1"
   },
-  "versionId": "195d5782-a745-4c93-ab56-7b1f0d52e754",
+  "versionId": "1f03fd1c-b612-4719-a50c-caf6a9200037",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "c7ca04f9e735919c7466cc63b1d7a6bad1499abd1b857504a07043f13429bc8e"
+    "instanceId": "63c06216e7fd7f02b61456f227bef7eb1e6fa276273e3d3cae12f3476ce180ab"
   },
-  "id": "y9U87ZaVlF9eEN0q",
+  "id": "tgMQxsCu4eNGMGT1",
   "tags": []
 }
