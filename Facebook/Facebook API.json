@@ -883,6 +883,1074 @@
       ],
       "id": "5c4fb834-8049-4e98-bbda-a662a3bd81b1",
       "name": "Sticky Note23"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "getThreadInfo"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1616,
+        2448
+      ],
+      "id": "3b17d7ee-25eb-465d-9acb-cd0c69f034c5",
+      "name": "Get Thread Info"
+    },
+    {
+      "parameters": {
+        "resource": "threads"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1968,
+        2448
+      ],
+      "id": "ab5516aa-d91d-4a08-9f25-0179deeaac7f",
+      "name": "Get Thread List"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "getThreadHistory"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2336,
+        2528
+      ],
+      "id": "508efd98-fed3-4a1c-b866-adb66b98b47f",
+      "name": "Get Thread History"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "createNewGroup"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2704,
+        2464
+      ],
+      "id": "b85ab4fd-b938-4c46-acaf-9f6c75d1d04f",
+      "name": "Thread: Create New"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "addUserToGroup"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3088,
+        2464
+      ],
+      "id": "e95666b2-a1a5-4427-b3e7-028f1c339cbf",
+      "name": "Thread: Add User"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "removeUserFromGroup"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3456,
+        2464
+      ],
+      "id": "1ae2b160-1fdb-4aee-a7d8-6a7bc878ab66",
+      "name": "Thread: Remove User"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "changeGroupImage"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3824,
+        2512
+      ],
+      "id": "16453324-3a7d-46fe-a7da-4e43090e03df",
+      "name": "Thread: Change Image"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "changeGroupTitle"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4192,
+        2464
+      ],
+      "id": "cf381ab9-78ce-4b87-9467-870059a65ae0",
+      "name": "Thread: Change Title"
+    },
+    {
+      "parameters": {
+        "resource": "threads",
+        "operation": "changeAdminStatus"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        4560,
+        2544
+      ],
+      "id": "3b9a0d93-8bbc-4a80-a954-0cdebf615ff4",
+      "name": "Thread: Change Admin"
+    },
+    {
+      "parameters": {
+        "content": "# Thread `Quản lý nhóm chat tại messenger (user)`\n",
+        "height": 336,
+        "width": 214,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1168,
+        2192
+      ],
+      "id": "4fc1b0b7-2b0c-46f3-8e3c-b853f7b9761e",
+      "name": "Sticky Note24"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Get Thread Info\n`Thông tin hội thoại`\n`Thread → Get Thread Info`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1488,
+        2064
+      ],
+      "id": "c7dabd8b-54ee-4866-bd4b-6126232f606f",
+      "name": "Sticky Note25"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Get Thread List\n`Danh sách hội thoại`\n`Thread → Get Thread List`\n# Options\n- **Limit (bắt buộc)**: Số lượng thread cần lấy\n- **Timestamp (ms)**: Mốc thời gian để phân trang. `0` = mới nhất\n# Parameters\n- **Tags**: Bộ lọc thread\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1856,
+        2064
+      ],
+      "id": "2e272a74-7317-40aa-be9f-0fc2f261ffe3",
+      "name": "Sticky Note26"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Get Thread History\n`Lịch sử tin nhắn`\n`Thread → Get Thread History`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Options\n- **Before Timestamp (ms)**: Mốc thời gian lấy trước đó. `0` = mới nhất\n# Parameters\n- **Amount (bắt buộc)**: Số lượng tin nhắn cần lấy\n",
+        "height": 608,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2224,
+        2064
+      ],
+      "id": "cb553b84-5c71-4699-9f07-6a6b3237e587",
+      "name": "Sticky Note27"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Create New\n`Tạo nhóm chat mới (messenger user)`\n`Thread → Thread: Create New`\n# Target\n- **Participant ID(s) (bắt buộc)**: Danh sách ID tạo nhóm (có thể nhiều, cách nhau bằng dấu phẩy)\n# Parameters\n- **Group Title**: Tên nhóm _(optional)_\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2592,
+        2064
+      ],
+      "id": "22464246-30f4-4f99-aa54-69093d799c29",
+      "name": "Sticky Note28"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Add User\n`Thêm thành viên vào nhóm chat (messenger user).`\n`Thread → Thread: Add User`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Target\n- **User ID(s) (bắt buộc)**: User ID cần thêm/xóa _(có thể nhiều, cách nhau bằng dấu phẩy)_\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2960,
+        2064
+      ],
+      "id": "f6821182-9443-4311-9f02-9fda836daabd",
+      "name": "Sticky Note29"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Remove User\n`Xóa thành viên khỏi nhóm chat (messenger user).`\n`Thread → Thread: Remove User`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Target\n- **User ID(s) (bắt buộc)**: User ID cần thêm/xóa _(có thể nhiều, cách nhau bằng dấu phẩy)_\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3328,
+        2064
+      ],
+      "id": "89468275-1f7c-4bcd-892e-2c9372503555",
+      "name": "Sticky Note30"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Change Image\n`Đổi ảnh nhóm (messenger user).`\n`Thread → Thread: Change Image`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Attachment\n- **Group Image Source**: Chọn nguồn ảnh nhóm\n- **Binary Property Name**: Tên binary property chứa ảnh\n- **File Path**: Đường dẫn file ảnh\n- **Image URL**: URL ảnh\n",
+        "height": 608,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3696,
+        2064
+      ],
+      "id": "cc259055-77c2-4e8f-86f1-ed86294e36f7",
+      "name": "Sticky Note31"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Change Title\n`Đổi tên nhóm (messenger user).`\n`Thread → Thread: Change Title`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Parameters\n- **Group Title (bắt buộc)**: Tên nhóm mới\n",
+        "height": 544,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4064,
+        2064
+      ],
+      "id": "64b2748a-fe2d-450b-a3ce-44f9868a9185",
+      "name": "Sticky Note32"
+    },
+    {
+      "parameters": {
+        "content": "# Thread: Change Admin\n`Thêm/bớt admin nhóm (messenger user).`\n`Thread → Thread: Change Admin`\n# Conversation\n- **Thread ID (bắt buộc)**: ID của người dùng hoặc nhóm chat\n# Target\n- **Admin User ID(s) (bắt buộc)**: User ID cần đổi quyền admin _(có thể nhiều, cách nhau bằng dấu phẩy)_\n# Parameters\n- **Set As Admin**: Bật để set admin, tắt để gỡ admin\n",
+        "height": 624,
+        "width": 352,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4432,
+        2064
+      ],
+      "id": "b524cad1-691c-435a-ac2f-b2f9cc26f83c",
+      "name": "Sticky Note33"
+    },
+    {
+      "parameters": {
+        "content": "# Post `Đăng bài, comment bài viết`",
+        "height": 320,
+        "width": 166
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1168,
+        2896
+      ],
+      "id": "69d2f833-3fd2-4d4d-8a4c-07e82fec2308",
+      "name": "Sticky Note34"
+    },
+    {
+      "parameters": {
+        "resource": "posting",
+        "operation": "createPost",
+        "postAttachmentType": "photoId"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1952,
+        3248
+      ],
+      "id": "5efe9eae-4bfe-4fdd-b3bf-38ab4268ff4c",
+      "name": "Post: Create (Profile)"
+    },
+    {
+      "parameters": {
+        "resource": "posting",
+        "operation": "createGroupPost"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2656,
+        3248
+      ],
+      "id": "3c1f188f-3a7e-4d70-a587-1a844fc41964",
+      "name": "Post: Create (Group)"
+    },
+    {
+      "parameters": {
+        "resource": "posting"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3296,
+        3088
+      ],
+      "id": "cdade664-0f95-4dfe-9853-64c49cbf0c8d",
+      "name": "Post: Comment"
+    },
+    {
+      "parameters": {
+        "resource": "posting",
+        "operation": "share"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3312,
+        3376
+      ],
+      "id": "dc2bdccb-8645-4122-b5a2-bc0a3ddc8a95",
+      "name": "Get Share Preview"
+    },
+    {
+      "parameters": {
+        "content": "# Post: Create (Profile)\n`Đăng bài lên trang cá nhân (user).`\n`Post → Post: Create (Profile)`\n# Conversation\n- **Attachment Type**: Chọn cách đính kèm ảnh\n# Target\n- **Photo ID(s)**: ID ảnh đã upload _(có thể nhiều, cách nhau bằng dấu phẩy)_  \n  _Gợi ý: Sử dụng nút Upload Media để lấy photoID._\n- **Doc ID Override**: Để trống để sử dụng mặc định\n# Message\n- **Post Text**: Nội dung bài viết\n- **Privacy**: Quyền riêng tư cho post\n# Attachment\n- **Binary Property Name(s)**: Tên binary property _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **File Path(s)**: Đường dẫn file _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **Attachment URL(s)**: URL ảnh _(có thể nhiều, cách nhau bằng dấu phẩy)_\n# Options\n- **Debug Raw Response**: Bật để trả về raw response khi debug\n",
+        "height": 640,
+        "width": 688
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1456,
+        2928
+      ],
+      "id": "9cfb9fc6-ae1b-459e-bfe4-d77d720c854b",
+      "name": "Sticky Note35"
+    },
+    {
+      "parameters": {
+        "content": "# Post: Create (Group)\n`Đăng bài lên nhóm (user).`\n`Post → Post: Create (Group)`\n# Conversation\n- **Attachment Type**: Chọn cách đính kèm ảnh\n# Target\n- **Group ID (bắt buộc)**: ID nhóm\n- **Photo ID(s)**: ID ảnh đã upload _(có thể nhiều, cách nhau bằng dấu phẩy; gợi ý: dùng nút Upload Media để lấy photoID)_\n- **Doc ID Override**: Để trống để sử dụng mặc định\n# Message\n- **Post Text**: Nội dung bài viết\n# Attachment\n- **Binary Property Name(s)**: Tên binary property _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **File Path(s)**: Đường dẫn file _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **Attachment URL(s)**: URL ảnh _(có thể nhiều, cách nhau bằng dấu phẩy)_\n# Options\n- **Debug Raw Response**: Bật để trả về raw response khi debug\n",
+        "height": 640,
+        "width": 688
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2160,
+        2928
+      ],
+      "id": "e62cde79-639e-4dbd-97e5-0235636d4b4e",
+      "name": "Sticky Note36"
+    },
+    {
+      "parameters": {
+        "content": "# Post: Comment\n`Bình luận bài viết bất kì (user, fb.com/groups/codedao12/posts/..ID/)`\n`Post → Post: Comment`\n# Target\n- **Post ID (bắt buộc)**: ID bài viết _(chuỗi số)_\n- **Reply Comment ID**: ID comment cần reply _(optional)_\n# Message\n- **Comment Text (bắt buộc)**: Nội dung comment\n",
+        "height": 320,
+        "width": 688
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2864,
+        2928
+      ],
+      "id": "90bed7d0-3a02-4661-bbfc-c2cd3f9d21c5",
+      "name": "Sticky Note37"
+    },
+    {
+      "parameters": {
+        "content": "# Post: Get Share Preview\n`Xem dữ liệu từ preview chia sẻ (user).`\n`Post → Get Share Preview`\n# Target\n- **Post ID (bắt buộc)**: ID bài viết _(chuỗi số)_\n",
+        "height": 304,
+        "width": 688
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2864,
+        3264
+      ],
+      "id": "b406a0ac-57fd-4e31-a8bc-67361905b724",
+      "name": "Sticky Note38"
+    },
+    {
+      "parameters": {
+        "content": "# Group `Tương tác nhóm facebook`",
+        "height": 320,
+        "width": 198,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1184,
+        3696
+      ],
+      "id": "34ddef21-8ffd-451e-a602-0a47849102ee",
+      "name": "Sticky Note39"
+    },
+    {
+      "parameters": {
+        "resource": "groups"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1632,
+        4064
+      ],
+      "id": "febadbf1-ba53-46fe-ae37-b417e506324f",
+      "name": "Get Group Posts"
+    },
+    {
+      "parameters": {
+        "resource": "groups",
+        "operation": "getGroupPostComments"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2080,
+        4016
+      ],
+      "id": "2f22d4c7-496f-4fd8-a15c-031ffe0ac1b6",
+      "name": "Get Group Post Comments"
+    },
+    {
+      "parameters": {
+        "content": "# Group: Get Group Posts\n`Lấy danh sách bài viết trong nhóm (user).`\n`Group → Get Group Posts`\n# Target\n- **Group ID (bắt buộc)**: ID nhóm\n# Options\n- **Limit**: Số lượng bài viết cần lấy _(1–50)_\n- **Cursor**: Cursor để phân trang _(optional; gợi ý: truyền end_cursor của lần trước để lấy trang kế tiếp)_\n- **Sorting**: Cách sắp xếp bài viết\n",
+        "height": 528,
+        "width": 448,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1472,
+        3696
+      ],
+      "id": "65a034ce-baa6-4169-b71e-ec547c7b06c1",
+      "name": "Sticky Note40"
+    },
+    {
+      "parameters": {
+        "content": "# Group: Get Group Post Comments\n`Lấy bình luận theo Story ID trong nhóm (user).`\n`Group → Get Group Post Comments`\n# Target\n- **Story ID (bắt buộc)**: Story ID dùng để đọc comment _(VD: Uzpf...=)_\n",
+        "height": 528,
+        "width": 448,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1936,
+        3696
+      ],
+      "id": "cb9d9244-fffc-44dc-9c30-c58d5dbbc9da",
+      "name": "Sticky Note41"
+    },
+    {
+      "parameters": {
+        "content": "# Page `Tương tác page facebook `",
+        "height": 320,
+        "width": 214,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1232,
+        4496
+      ],
+      "id": "3dd2079c-3442-4ae4-a8ce-29480e4671c2",
+      "name": "Sticky Note42"
+    },
+    {
+      "parameters": {
+        "resource": "pages"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1696,
+        4768
+      ],
+      "id": "06429a5d-5be0-4d71-8a61-b34f842a25df",
+      "name": "Get Page Posts"
+    },
+    {
+      "parameters": {
+        "resource": "pages",
+        "operation": "getPagePostComments"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2112,
+        4768
+      ],
+      "id": "d39542fd-a48d-4b1f-af76-b73b1a733f22",
+      "name": "Get Page Post Comments"
+    },
+    {
+      "parameters": {
+        "content": "# Group: Get Group Posts\n`Lấy danh sách bài viết trong nhóm (user).`\n`Group → Get Group Posts`\n# Target\n- **Group ID (bắt buộc)**: ID nhóm\n# Options\n- **Limit**: Số lượng bài viết cần lấy _(1–50)_\n- **Cursor**: Cursor để phân trang _(optional; gợi ý: truyền end_cursor của lần trước để lấy trang kế tiếp)_\n- **Sorting**: Cách sắp xếp bài viết\n",
+        "height": 528,
+        "width": 448,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1552,
+        4416
+      ],
+      "id": "d5adf9bc-97fa-4ef0-8ec8-89f27a394963",
+      "name": "Sticky Note43"
+    },
+    {
+      "parameters": {
+        "content": "# Page: Get Page Post Comments\n`Lấy bình luận theo Story ID trên page (user).`\n`Page → Get Page Post Comments`\n# Target\n- **Story ID (bắt buộc)**: Story ID dùng để đọc comment _(VD: Uzpf...=)_\n",
+        "height": 528,
+        "width": 288,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2016,
+        4416
+      ],
+      "id": "c35f8784-b70c-4115-a4d2-a45948fe0230",
+      "name": "Sticky Note44"
+    },
+    {
+      "parameters": {
+        "content": "# Notes `Ghi chú Messenger (user)`",
+        "height": 320,
+        "width": 230,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1216,
+        5056
+      ],
+      "id": "dbb17024-51d1-436b-b952-a9a1169e98df",
+      "name": "Sticky Note45"
+    },
+    {
+      "parameters": {
+        "resource": "notes"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2560,
+        5200
+      ],
+      "id": "29f6a51e-db1a-441b-bc5e-f0e883d24ea1",
+      "name": "Check Note"
+    },
+    {
+      "parameters": {
+        "resource": "notes",
+        "operation": "create"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1664,
+        5296
+      ],
+      "id": "55abaf5f-5197-47f4-a8e8-1d1453e186a9",
+      "name": "Create Note"
+    },
+    {
+      "parameters": {
+        "resource": "notes",
+        "operation": "delete"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1952,
+        5296
+      ],
+      "id": "6b9c77e2-192c-4184-ae97-70e92938b6d3",
+      "name": "Delete Note"
+    },
+    {
+      "parameters": {
+        "resource": "notes",
+        "operation": "recreate"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2256,
+        5376
+      ],
+      "id": "09fad9d0-1869-4564-9cc8-6a3d8fb4e9ed",
+      "name": "Recreate Note"
+    },
+    {
+      "parameters": {
+        "content": "# Notes: Create Note\n`Tạo note.`\n`Notes → Create Note`\n# Message\n- **Note Text (bắt buộc)**: Nội dung note\n- **Privacy**: Quyền riêng tư cho note\n",
+        "height": 496,
+        "width": 288,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1568,
+        5008
+      ],
+      "id": "4bd4f042-83ac-4ff9-8ae5-12bd8df48150",
+      "name": "Sticky Note46"
+    },
+    {
+      "parameters": {
+        "content": "# Notes: Delete Note\n`Xóa note.`\n`Notes → Delete Note`\n# Target\n- **Note ID (bắt buộc)**: ID của note\n",
+        "height": 496,
+        "width": 288,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1872,
+        5008
+      ],
+      "id": "b12272ca-1ed7-4a54-8061-c80da41557e0",
+      "name": "Sticky Note47"
+    },
+    {
+      "parameters": {
+        "content": "# Notes: Recreate Note\n`Xóa rồi tạo lại.`\n`Notes → Recreate Note`\n# Target\n- **Old Note ID (bắt buộc)**: ID note cũ cần xóa\n# Message\n- **New Note Text (bắt buộc)**: Nội dung note mới\n",
+        "height": 512,
+        "width": 288,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2176,
+        5008
+      ],
+      "id": "6d5a4014-1d86-4398-b31d-0ee350916cdc",
+      "name": "Sticky Note48"
+    },
+    {
+      "parameters": {
+        "content": "# Notes: Check Note\n`Xem note hiện tại.`\n`Notes → Check Note`\n",
+        "height": 496,
+        "width": 288,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2480,
+        5008
+      ],
+      "id": "0010d143-b46a-44cc-9a75-da4f02b1802b",
+      "name": "Sticky Note49"
+    },
+    {
+      "parameters": {
+        "content": "# Story `Story Facebook (user)`",
+        "height": 320,
+        "width": 230,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1216,
+        5712
+      ],
+      "id": "a677ed3b-2fef-47bc-81a1-fd5b23fbad6c",
+      "name": "Sticky Note50"
+    },
+    {
+      "parameters": {
+        "resource": "story"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        6096
+      ],
+      "id": "985ade5d-8659-4260-b197-918ded0acb91",
+      "name": "Create Story"
+    },
+    {
+      "parameters": {
+        "resource": "story",
+        "operation": "storyReact"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1984,
+        6096
+      ],
+      "id": "7c80bb05-a0c3-4311-874b-fe2e6c0a28e8",
+      "name": "React Story"
+    },
+    {
+      "parameters": {
+        "resource": "story",
+        "operation": "storyMsg"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2304,
+        6096
+      ],
+      "id": "04f52dc6-4fcd-48a4-bf3c-ca9c76bd1762",
+      "name": "Reply Story"
+    },
+    {
+      "parameters": {
+        "content": "# Story: Create Story\n`Tạo story.`\n`Story → Create Story`\n# Message\n- **Story Text (bắt buộc)**: Nội dung story\n- **Font**: Font cho story\n- **Background**: Nền story\n",
+        "height": 528,
+        "width": 288,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1600,
+        5712
+      ],
+      "id": "d4d280bd-17ec-4348-96a1-a4867018fdc2",
+      "name": "Sticky Note51"
+    },
+    {
+      "parameters": {
+        "content": "# Story: React Story\n`React story.`\n`Story → React Story`\n# Target\n- **Story ID or URL (bắt buộc)**: ID hoặc URL của story\n# Options\n- **Reaction (bắt buộc)**: Emoji reaction _(vd: ❤️ 👍 😆 😡 😢 😮 🤗)_\n",
+        "height": 528,
+        "width": 288,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1904,
+        5712
+      ],
+      "id": "fab87aeb-30bf-4d1a-a88b-e20a2fdaac5d",
+      "name": "Sticky Note52"
+    },
+    {
+      "parameters": {
+        "content": "# Story: Reply Story\n`Trả lời story.`\n`Story → Reply Story`\n# Target\n- **Story ID or URL (bắt buộc)**: ID hoặc URL của story\n# Message\n- **Story Reply Message (bắt buộc)**: Nội dung trả lời story\n",
+        "height": 528,
+        "width": 288,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2208,
+        5712
+      ],
+      "id": "ec967b86-3ca0-49d4-b943-8bbb2de92f64",
+      "name": "Sticky Note53"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker `Sticker và pack (user)`",
+        "height": 320,
+        "width": 230
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1232,
+        6384
+      ],
+      "id": "99e29aa3-9858-4918-9a00-df909d56e85f",
+      "name": "Sticky Note54"
+    },
+    {
+      "parameters": {
+        "resource": "stickers"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1936,
+        6656
+      ],
+      "id": "ffdb31d3-d821-410c-b4c1-5304dec8e824",
+      "name": "List My Packs"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "search"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1616,
+        6656
+      ],
+      "id": "5f0ed731-30a2-4eb1-b20e-8fc9ee62eb75",
+      "name": "Search Stickers"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "getStorePacks"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2240,
+        6656
+      ],
+      "id": "06a1e007-225a-4835-917d-6197e6dcd655",
+      "name": "Get Store Packs"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Search Stickers\n`Tìm sticker.`\n`Sticker → Search Stickers`\n# Parameters\n- **Search Query (bắt buộc)**: Từ khóa tìm sticker\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1536,
+        6384
+      ],
+      "id": "7b7c4623-c11b-4e31-8348-2b50808f4242",
+      "name": "Sticky Note55"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: List My Packs\n`Danh sách pack của bạn.`\n`Sticker → List My Packs`\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1840,
+        6384
+      ],
+      "id": "73293cc8-0285-4122-835d-407663a7fefc",
+      "name": "Sticky Note56"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Get Store Packs\n`Danh sách pack trên store.`\n`Sticker → Get Store Packs`\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2144,
+        6384
+      ],
+      "id": "6fdf1cf0-2ad4-43c4-bf58-960dfe6b247e",
+      "name": "Sticky Note57"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: List All Packs\n`Gộp tất cả pack.`\n`Sticker → List All Packs`\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2448,
+        6384
+      ],
+      "id": "baf0813d-f4eb-4568-a5a0-0793869fba9f",
+      "name": "Sticky Note58"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "listAllPacks"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2544,
+        6656
+      ],
+      "id": "efd1e312-cb7d-4d0a-8b2a-f89d019398fe",
+      "name": "List All Packs"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "addPack"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        2848,
+        6656
+      ],
+      "id": "f9a00959-ae34-497b-95ad-7635c3cded3a",
+      "name": "Add Pack"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "getStickersInPack"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3152,
+        6656
+      ],
+      "id": "a4e79ca9-b035-4d68-aa2f-b5fc69ef4941",
+      "name": "Get Stickers In Pack"
+    },
+    {
+      "parameters": {
+        "resource": "stickers",
+        "operation": "getAiStickers"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        3424,
+        6656
+      ],
+      "id": "d2658cc6-86c4-41c4-950e-8498649aa2a9",
+      "name": "Get AI Stickers"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Add Pack\n`Thêm pack theo ID.`\n`Sticker → Add Pack`\n# Target\n- **Pack ID (bắt buộc)**: ID của sticker pack\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2752,
+        6384
+      ],
+      "id": "f834f25b-5a50-4e73-802f-57ac3a5bda14",
+      "name": "Sticky Note59"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Get Stickers In Pack\n`Lấy sticker trong pack.`\n`Sticker → Get Stickers In Pack`\n# Target\n- **Pack ID (bắt buộc)**: ID của sticker pack\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3056,
+        6384
+      ],
+      "id": "e6d7dca2-7e38-42da-b678-f4040639426c",
+      "name": "Sticky Note60"
+    },
+    {
+      "parameters": {
+        "content": "# Sticker: Get AI Stickers\n`Sticker AI trending.`\n`Sticker → Get AI Stickers`\n# Options\n- **Limit**: Số lượng sticker AI\n",
+        "height": 432,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3360,
+        6384
+      ],
+      "id": "0030b50d-3998-4250-8100-c704023c8fae",
+      "name": "Sticky Note61"
+    },
+    {
+      "parameters": {
+        "content": "# Upload Media `Tải phương tiện lên và lấy ID`",
+        "height": 448,
+        "width": 246,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1280,
+        6976
+      ],
+      "id": "c98f615b-a9c7-471f-ac48-8d2c48ae3b69",
+      "name": "Sticky Note62"
+    },
+    {
+      "parameters": {
+        "content": "# Upload Media: Get Photo ID\n`Upload ảnh để lấy Photo ID.`\n`Upload Media → Get Photo ID`\n# Conversation\n- **Attachment Type**: Chọn cách upload media _(gợi ý: chọn Binary / File Path / URLs để lấy Photo ID)_\n# Target\n- **Personal or Page ID**: ID người đăng hoặc pageId đăng _(gợi ý: để trống nếu dùng tài khoản cá nhân, hoặc nhập page ID)_\n# Attachment\n- **Binary Property Name(s)**: Tên binary property _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **File Path(s)**: Đường dẫn file _(có thể nhiều, cách nhau bằng dấu phẩy)_\n- **Attachment URL(s)**: URL ảnh _(có thể nhiều, cách nhau bằng dấu phẩy)_\n",
+        "height": 464,
+        "width": 528,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1536,
+        6976
+      ],
+      "id": "3be96b07-f32e-446b-9900-1488637cfc9e",
+      "name": "Sticky Note63"
+    },
+    {
+      "parameters": {
+        "resource": "media"
+      },
+      "type": "n8n-nodes-ultimate.facebookUser",
+      "typeVersion": 1,
+      "position": [
+        1344,
+        7264
+      ],
+      "id": "fb515da0-a50a-483d-a6ff-c4a3e4445fd8",
+      "name": "Upload media"
     }
   ],
   "pinData": {},
@@ -1049,13 +2117,134 @@
           }
         ]
       ]
+    },
+    "Get Thread Info": {
+      "main": [
+        [
+          {
+            "node": "Get Thread List",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Thread List": {
+      "main": [
+        [
+          {
+            "node": "Get Thread History",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Thread History": {
+      "main": [
+        [
+          {
+            "node": "Thread: Create New",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thread: Create New": {
+      "main": [
+        [
+          {
+            "node": "Thread: Add User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thread: Add User": {
+      "main": [
+        [
+          {
+            "node": "Thread: Remove User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thread: Remove User": {
+      "main": [
+        [
+          {
+            "node": "Thread: Change Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thread: Change Image": {
+      "main": [
+        [
+          {
+            "node": "Thread: Change Title",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Thread: Change Title": {
+      "main": [
+        [
+          {
+            "node": "Thread: Change Admin",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Note": {
+      "main": [
+        [
+          {
+            "node": "Delete Note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Delete Note": {
+      "main": [
+        [
+          {
+            "node": "Recreate Note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recreate Note": {
+      "main": [
+        [
+          {
+            "node": "Check Note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
   "settings": {
     "executionOrder": "v1"
   },
-  "versionId": "9d05995d-8cfc-4ca3-9efb-f190ac2c0307",
+  "versionId": "3dc95a36-de2a-4c64-a3f6-5b4a1f57c35c",
   "meta": {
     "instanceId": "63c06216e7fd7f02b61456f227bef7eb1e6fa276273e3d3cae12f3476ce180ab"
   },
